@@ -74,7 +74,7 @@ h1,h2,h3{text-shadow:none}
 
 /* ---------- TODAY (ARC01) ---------- */
 .arc01-today{position:relative;display:flex;flex-direction:column;gap:16px;padding-top:4px}
-.arc01-today::before{content:"";position:absolute;z-index:-1;pointer-events:none;width:620px;height:620px;border-radius:50%;top:-340px;right:-480px;
+.arc01-today::before{content:"";position:absolute;z-index:-1;pointer-events:none;width:620px;height:620px;border-radius:50%;top:-380px;right:-530px;
   background:radial-gradient(circle at 32% 68%,#0E1834 0%,#070C1C 58%,#04060E 100%);
   box-shadow:inset 26px -20px 36px -20px rgba(185,205,255,.85),inset 70px -60px 110px -50px rgba(90,125,230,.38),-14px 16px 70px -18px rgba(110,145,255,.5)}
 .t-head{display:flex;align-items:center;gap:18px;padding:6px 2px 2px}
@@ -202,3 +202,42 @@ h1,h2,h3{text-shadow:none}
 .t-more[open] summary{margin-bottom:4px}
 .t-av-in img.arc01-av{object-position:50% 0;transform:scale(1.55);transform-origin:50% 6%}
 .dh-figure .charimg.arc01-av,.ph-figure .charimg.arc01-av,.gi-hero .charimg.arc01-av{transform:none;object-fit:cover;object-position:50% 10%}
+
+/* ==========================================================================
+   v3.1 — cohérence sur TOUS les écrans (retour d'Ali sur iPhone)
+   Règle : Inter partout dans l'interface ; serif réservé aux titres d'écran,
+   titres de section, grands chiffres, marque et paroles du guide.
+   Chiffres alignés (lnum) : Cormorant a des chiffres « elzéviriens » par défaut.
+   ========================================================================== */
+#screen *,#stepper *,.gamenav *{font-family:var(--a-sans)}
+#screen .title,#screen .sec-h,#screen .t-hello,#screen .t-xp-v,#screen .t-rw-t,#screen .aa-name,#screen .ph-level,
+#screen .disc-say,#screen .quote,#screen .heroline,#screen .arc01-word,#screen .set-about-name,#screen .mk-bro-title,
+#screen .pathname,#screen .vb-empty-line,.brand .word{font-family:var(--a-serif)}
+.brand .word,#screen .title,#screen .sec-h,#screen .t-hello,#screen .t-xp-v,#screen .t-rw-t,#screen .aa-name,#screen .ph-level,
+#screen .arc01-word,#screen .set-about-name,#screen .mk-bro-title,#screen [class*="num"],#screen [class*="val"]{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+#screen .mk-bro-title{text-transform:none;letter-spacing:0;font-size:24px}
+#screen .disc-say{font-size:16.5px;line-height:1.5;color:#DCE3F3}
+
+/* Sections du journal / progression : vraies cartes avec marge interne */
+.dash-sec{padding:18px 16px}
+.dash-sec>.sec-h:first-child{margin-top:0}
+
+/* Contrôles segmentés (Journal, Calendrier, Paramètres, Marchés) */
+.jtabs,.cal-views,.set-seg{display:flex;gap:4px;padding:4px;border-radius:16px;background:rgba(8,13,28,.6);border:1px solid rgba(120,150,199,.18)}
+.jtab,.cal-vbtn,.set-segb{flex:1 1 0;min-width:0;min-height:40px;border-radius:12px;border:1px solid transparent;background:none;
+  font:600 13px/1.2 var(--a-sans)!important;letter-spacing:0!important;text-transform:none!important;color:#8E9DC0;padding:8px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.jtab.on,.cal-vbtn.on,.set-segb.on{color:#F2F5FF;background:linear-gradient(180deg,rgba(64,92,168,.45),rgba(24,38,80,.6));border-color:rgba(141,168,240,.5);box-shadow:0 0 18px -8px rgba(110,145,240,.9)}
+.mk-opt{font:600 14px/1.2 var(--a-sans)!important;letter-spacing:.01em!important;text-transform:none!important}
+
+/* Libellés */
+.mood-lbl,.stat-name,.cal-label,.ag-time,.hz-care-title,.hz-durval{letter-spacing:0!important;text-transform:none!important}
+.stat-name{font-weight:500;color:#E4EAF8}
+.disc-name,.hz-h,.ph-rank,.set-about-beta,.corner{font-family:var(--a-sans)!important;font-weight:600;font-size:11px!important;letter-spacing:.14em!important;text-transform:uppercase;color:#9FB2DA}
+.footmotto,.footmotto span{font-family:var(--a-sans)!important;font-size:10px;letter-spacing:.14em}
+.cal-views{width:100%;max-width:440px;margin-left:auto;margin-right:auto}
+.cal-vbtn{flex:1 1 0}
+.j-subday{font-family:var(--a-sans)!important;text-transform:none!important;letter-spacing:0!important;font-size:13.5px;color:#9FAFCF}
+#screen .btn,#screen button:not(.t-count){text-transform:none;letter-spacing:.01em}
+#screen .tstate{font-family:var(--a-sans);letter-spacing:.08em}
+/* Illustrations héritées (Voies, guides) : ramenées dans la palette froide en attendant leur remplacement */
+.charimg:not(.arc01-av),.gface img,.set-gface img,.guidefig img,[class*="guide"] img:not(.arc01-av),.disc-face img{filter:grayscale(.7) sepia(.25) hue-rotate(185deg) saturate(1.5) brightness(.92)}

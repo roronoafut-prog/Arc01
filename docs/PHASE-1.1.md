@@ -16,3 +16,8 @@ smoke (landing, 5 onglets, onboarding, sauvegarde intacte) · backup (export/imp
 ## Limites
 - Les polices ne se chargent pas dans l'environnement de test : rendu réel à vérifier sur iPhone.
 - Poids : 1,27 Mo (images embarquées). Sortie en fichiers séparés prévue Phase 8.
+
+## v3.1 — correctif cohérence (retour iPhone d'Ali)
+Problème : la nouvelle DA n'était appliquée correctement que sur Today ; Journal, Calendrier, Progression et onboarding gardaient des cartes sans marge interne, des onglets en serif majuscule espacé, et Cormorant affichait « 0 1 » en chiffres elzéviriens (petits, décalés).
+Corrigé : Inter partout dans l'interface, serif réservé aux titres/chiffres/marque/guide ; chiffres alignés (`lnum`) ; marge interne de toutes les sections-cartes ; contrôles segmentés refaits ; boutons sans majuscules espacées ; illustrations héritées teintées dans la palette froide.
+Vérification : script `tools/audit_cards.py` (cartes sans padding + inventaire des polices par écran) sur les 8 vues, puis captures.
