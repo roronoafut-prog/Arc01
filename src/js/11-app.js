@@ -1808,7 +1808,7 @@ var nm = meta.prayerKey ? T('pray_' + meta.prayerKey) : goalDisplayName(g);
 var rec = checkinRec(ciSel);
 function panel(inner) {
 return '<div class="ad-scrim" data-ciclose="1"></div><div class="ad-panel ci-panel" style="--accent:' + acc + '" role="dialog" aria-modal="true">' +
-'<button class="ad-x" data-ciclose="1" aria-label="close">✕</button>' + inner + '</div>';
+'<button class="ad-x" data-ciclose="1" aria-label="close">✕</button>' + (window.ARC01UI && window.ARC01UI.questBanner ? window.ARC01UI.questBanner(state, ar, meta) : '') + inner + '</div>';
 }
 function rows() {
 var r = '<div class="adr"><span>' + esc(T('ci_quest')) + '</span><b>' + esc(nm) + '</b></div>' +
@@ -2982,7 +2982,7 @@ return '<div class="gamewrap"><div class="gamescreen consequence cine ascension 
 }
 if (p.type === 'levelup') {
 return '<div class="gamewrap"><div class="gamescreen consequence lvlup">' +
-'<div class="lvlup-card fadein"><div class="lu-kick">' + esc(T('level_up')) + '</div>' +
+'<div class="lvlup-card fadein">' + (window.ARC01UI && window.ARC01UI.levelUpArt ? window.ARC01UI.levelUpArt(state) : '') + '<div class="lu-kick">' + esc(T('level_up')) + '</div>' +
 '<div class="lu-lvl">' + esc(T('level_word')) + ' ' + p.level + '</div>' +
 '<button class="btn" data-pending="continue">' + esc(T('nav_continue')) + ' <span class="arrow">→</span></button></div>' +
 '</div></div>';

@@ -430,3 +430,26 @@ h1,h2,h3{text-shadow:none}
   .vx-stack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   .arc01-vx{max-width:1100px}
 }
+
+/* ==========================================================================
+   Banques d'images v4 : vignettes de paliers, phases, bannières de quête, level up, états vides
+   ========================================================================== */
+.vx-stage-body,.vx-ch-body{position:relative;overflow:hidden;padding-left:14px}
+.vx-stage-img,.vx-ch-img{position:absolute;inset:0;z-index:0;pointer-events:none}
+.vx-stage-img img,.vx-ch-img img{position:absolute;right:0;top:0;height:100%;width:62%;object-fit:cover;object-position:50% 25%;opacity:.55;
+  -webkit-mask:linear-gradient(90deg,transparent,#000 55%);mask:linear-gradient(90deg,transparent,#000 55%)}
+.vx-stage-body>*:not(.vx-stage-img),.vx-ch-body>*:not(.vx-ch-img){position:relative;z-index:1}
+.lock .vx-stage-img img,.lock .vx-ch-img img{opacity:.22;filter:grayscale(.6) brightness(.7)}
+.cur .vx-stage-img img,.cur .vx-ch-img img{opacity:.75}
+.vx-stage-body,.vx-ch-body{min-height:64px}
+.q-banner{margin:-18px -18px 14px;height:132px;overflow:hidden;border-radius:var(--r-lg) var(--r-lg) 0 0;position:relative}
+.q-banner img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;display:block}
+.q-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--c-card) 2%,transparent 70%)}
+.lu-art{width:min(320px,80vw);aspect-ratio:2/1;margin:0 auto 14px;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--card-bd);box-shadow:0 0 40px -12px rgba(131,181,229,.7)}
+.lu-art img{width:100%;height:100%;object-fit:cover;display:block;animation:luIn .9s ease both}
+@keyframes luIn{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+.lvlup-card .lu-lvl{font-family:var(--f-serif);font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.vx-empty-img{display:block;width:100%;max-width:260px;aspect-ratio:2/1;object-fit:cover;border-radius:var(--r-md);margin:0 auto 6px;opacity:.9}
+.v4-empty .vx-empty-img{max-width:220px}
+.charimg.arc01-phase{object-fit:cover;object-position:50% 20%}
+@media (prefers-reduced-motion:reduce){.lu-art img{animation:none}}

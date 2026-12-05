@@ -8,7 +8,11 @@ BASE = json.load(open(os.path.join(os.path.dirname(__file__), 'fixture-save.json
 P = [('entrepreneur', 'male', 'strategist', 'Adam', ['trading', 'ecommerce', 'finance'], ['physical', 'intellect', 'career']),
      ('etudiante', 'female', 'ascendant', 'Sofia', ['studies', 'medicine', 'sport'], ['physical', 'intellect', 'health']),
      ('creatrice', 'female', 'rebel', 'Yasmine', ['fashion', 'content', 'entrepreneur'], ['creativity', 'career', 'spiritual']),
-     ('sportif', 'male', 'hunter', 'Thomas', ['sport', 'combat', 'nutrition'], ['physical', 'health', 'spiritual'])]
+     ('sportif', 'male', 'hunter', 'Thomas', ['sport', 'combat', 'nutrition'], ['physical', 'health', 'spiritual']),
+     ('artisan', 'male', 'rebel', 'Hugo', ['craft'], ['creativity', 'career', 'physical']),
+     ('restaurateur', 'female', 'strategist', 'Ines', ['food', 'entrepreneur'], ['career', 'health', 'physical']),
+     ('architecte', 'male', 'ascendant', 'Leo', ['architecture'], ['creativity', 'intellect', 'spiritual']),
+     ('modeuse', 'female', 'hunter', 'Nora', ['fashion', 'ecommerce'], ['creativity', 'career', 'physical'])]
 res = {'errors': []}
 async def main():
     async with async_playwright() as p:
@@ -23,7 +27,7 @@ async def main():
             await pg.goto('file://' + SRC); await pg.wait_for_timeout(1500)
             for c in cats:
                 await pg.click(f'[data-ax-cat="{c}"]'); await pg.wait_for_timeout(150)
-            if key == 'creatrice':
+            if key in ('creatrice', 'architecte'):
                 await pg.fill('#ax-name', 'Atelier bijoux'); await pg.select_option('#ax-catsel', 'craft'); await pg.click('[data-ax-addcustom]'); await pg.wait_for_timeout(200)
             await pg.screenshot(path=f'{OUT}/{key}_1_activites.png')
             acc = pg.locator('[data-ax-accept]')
@@ -40,6 +44,9 @@ async def main():
             for tab, nm in shots:
                 await pg.evaluate("t=>{const s=window.ARC01App.getState();s.game.tab=t;window.ARC01App.render();window.scrollTo(0,0)}", tab); await pg.wait_for_timeout(350)
                 await pg.screenshot(path=f'{OUT}/{key}_{nm}.png')
+                await pg.wait_for_timeout(250)
+                broken = await pg.evaluate("[...document.querySelectorAll('#screen img')].filter(i=>i.complete && i.naturalWidth===0).map(i=>i.src.slice(0,80))")
+                if broken: res['errors'].append(f'{key}/{tab}: images cassées {broken[:3]}')
                 txt = await pg.locator('#screen').inner_text()
                 for bad in ['Ali', 'AMARA', 'Gaia', 'Villeurbanne', 'Hajj']:
                     if bad in txt: res['errors'].append(f'{key}/{tab}: contenu exemple "{bad}"')

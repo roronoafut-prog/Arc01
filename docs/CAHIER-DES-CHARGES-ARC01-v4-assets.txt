@@ -1,0 +1,1187 @@
+MASTER PROMPT — ARC01 : INTÉGRATION COMPLÈTE DES ASSETS, IMMERSION ET FINALISATION DE LA DIRECTION ARTISTIQUE
+
+1. Contexte et objectif
+
+Tu disposes déjà du projet ARC01, anciennement Winter Arc, de son architecture, de ses fonctionnalités, de ses données et des précédentes instructions concernant sa refonte.
+
+Je te transmets maintenant de nouvelles banques d’images et des références graphiques beaucoup plus complètes.
+
+Je veux que tu exploites ces ressources pour améliorer l’intégralité de la plateforme et atteindre le niveau de qualité visuelle présenté dans les maquettes.
+
+L’objectif est de transformer ARC01 en une véritable plateforme premium de développement personnel gamifié, avec une identité RPG contemporaine, cinématique, immersive et professionnelle.
+
+L’utilisateur doit avoir l’impression d’être le personnage principal d’une histoire qui évolue en fonction de ses décisions, de ses ambitions, de ses efforts et de sa progression réelle.
+
+Ne te contente pas de modifier quelques images sur le tableau de bord. Travaille sur l’ensemble des interfaces et assure une cohérence graphique globale.
+
+2. Sauvegarde obligatoire
+
+Avant toute intervention :
+
+* Effectue une sauvegarde complète de la version actuelle.
+* Crée un commit Git de référence.
+* Crée une branche dédiée à cette intégration graphique.
+* Sauvegarde les ressources graphiques existantes.
+* Préserve les configurations et les structures de données.
+* Vérifie que la version précédente peut être restaurée.
+* Identifie toutes les fonctionnalités actuellement disponibles.
+* Ne supprime aucune fonctionnalité.
+* Ne réinitialise aucune donnée utilisateur.
+* Ne modifie pas les règles métier sans nécessité.
+* Ne déploie pas en production avant d’avoir effectué les tests.
+
+Les améliorations doivent être progressives, maîtrisées et réversibles.
+
+3. Analyse complète des banques d’images fournies
+
+Analyse individuellement toutes les images que je te transmets.
+
+Tu disposes notamment de références concernant :
+
+* Les personnages masculins.
+* Les personnages féminins.
+* Les quatre archétypes.
+* Les variantes physiques des personnages.
+* Les portraits.
+* Les avatars.
+* Les bannières.
+* Les illustrations de progression.
+* Les activités professionnelles.
+* Les activités personnelles.
+* Les lieux de carrière.
+* Les environnements sportifs.
+* Les environnements d’apprentissage.
+* Les quêtes quotidiennes.
+* Les quêtes professionnelles.
+* Les quêtes sportives.
+* Les quêtes personnelles.
+* Les objectifs à long terme.
+* Les récompenses.
+* Les coffres.
+* Les badges.
+* Les trophées.
+* Les rangs.
+* Les passages de niveau.
+* Les fonds d’écran.
+* Les éléments cosmétiques.
+* Les interfaces mobiles et desktop.
+* Le design system ARC01.
+
+Certaines images sont des planches contenant plusieurs illustrations.
+
+Tu dois identifier et extraire proprement les illustrations exploitables, les recadrer individuellement et les organiser dans des fichiers distincts.
+
+Ne place jamais une planche complète en arrière-plan d’une page.
+
+Ne conserve pas les textes, titres, bordures ou éléments d’interface présents sur les planches lorsque tu extrais une illustration destinée à servir d’asset.
+
+Si une illustration ne peut pas être extraite proprement ou si sa résolution est insuffisante, identifie-la dans un inventaire des ressources manquantes.
+
+Ne prétends pas qu’une miniature agrandie est une véritable illustration HD.
+
+4. Respect absolu de la direction artistique ARC01
+
+L’identité graphique doit rester fidèle aux références transmises.
+
+Atmosphère générale :
+
+* Sombre.
+* Cinématique.
+* Immersive.
+* Contemporaine.
+* Élégante.
+* Légèrement futuriste.
+* Inspirée des anime matures et des RPG premium.
+* Professionnelle et minimaliste.
+
+Palette principale :
+
+* Noir abyssal : #06090F
+* Noir profond : #0A0D14
+* Bleu nuit : #101827
+* Surface principale : #111B29
+* Surface secondaire : #172233
+* Bordures : #29374A
+* Bleu acier : #7894B8
+* Bleu lumineux : #83B5E5
+* Argent froid : #B9C8DC
+* Texte principal : #F1F3F7
+* Texte secondaire : #A0AABD
+* Texte tertiaire : #77859B
+* Or champagne : #BFAF8A
+* Vert de validation : #65B5A0
+* Rouge d’alerte : #C46B73
+
+L’or doit rester exceptionnel et discret.
+
+Il doit principalement être réservé aux récompenses rares, aux rangs prestigieux et aux accomplissements importants.
+
+Je ne veux pas d’une application noire et dorée avec des contours lumineux partout.
+
+Privilégie le bleu nuit, le noir, l’argent et les nuances de bleu acier.
+
+Utilise des effets lumineux localisés, des ombres naturelles, des dégradés et des bordures fines.
+
+Évite les effets néon excessifs, les interfaces médiévales, les décorations inutiles et les designs génériques reconnaissables comme étant générés par une IA.
+
+5. Typographie et composants
+
+Conserve une typographie éditoriale élégante pour les grands titres, inspirée de Cormorant Garamond ou Playfair Display.
+
+Utilise Inter ou Manrope pour les informations fonctionnelles, les menus, les boutons et les statistiques.
+
+Les composants doivent présenter :
+
+* Des bordures fines.
+* Des surfaces légèrement translucides.
+* Des angles arrondis cohérents.
+* Une profondeur visuelle discrète.
+* Des espacements maîtrisés.
+* Une excellente lisibilité.
+* Une iconographie homogène.
+* Des états interactifs clairs.
+
+Centralise ces règles dans le design system existant.
+
+Ne crée pas une direction artistique différente pour chaque module.
+
+6. Organisation professionnelle des ressources graphiques
+
+Organise les ressources dans une architecture cohérente, adaptée au framework actuel.
+
+Structure indicative :
+
+assets/arc01/
+
+* branding/
+* backgrounds/
+* characters/male/
+* characters/female/
+* avatars/
+* guides/
+* activities/
+* locations/
+* quests/
+* missions/
+* progression/
+* rewards/
+* achievements/
+* ranks/
+* cosmetics/
+* events/
+* icons/
+* empty-states/
+
+Pour les personnages :
+
+characters/male/hunter/
+
+characters/male/strategist/
+
+characters/male/ascendant/
+
+characters/male/rebel/
+
+characters/female/hunter/
+
+characters/female/strategist/
+
+characters/female/ascendant/
+
+characters/female/rebel/
+
+Pour chaque personnage, organise les ressources disponibles :
+
+* Portrait.
+* Avatar.
+* Illustration de sélection.
+* Bannière.
+* Foundation.
+* Evolution.
+* Mastery.
+* Ascension.
+* Variantes contextuelles.
+
+Utilise des noms de fichiers explicites et cohérents.
+
+Crée un registre centralisé des assets permettant de retrouver automatiquement la bonne illustration selon le contexte.
+
+Ne référence jamais des fichiers qui n’existent pas réellement.
+
+7. Intégration des personnages masculins et féminins
+
+Les personnages doivent devenir un élément central de l’expérience ARC01.
+
+Conserve les quatre archétypes existants :
+
+The Hunter
+
+Discipline, force, endurance et détermination.
+
+The Strategist
+
+Maîtrise, analyse, planification et exécution.
+
+The Ascendant
+
+Évolution, connaissance, équilibre et élévation.
+
+The Rebel
+
+Liberté, créativité, indépendance et audace.
+
+Chaque archétype doit disposer d’une version masculine et féminine.
+
+Exploite les nouvelles banques d’images masculines et féminines ainsi que les variantes disponibles.
+
+Lorsque les illustrations le permettent, propose différentes apparences physiques :
+
+* Coiffures.
+* Carnations.
+* Couleurs de cheveux.
+* Tenues.
+* Styles vestimentaires.
+* Accessoires.
+
+Conserve une cohérence entre le portrait, l’avatar, les bannières et les illustrations de progression d’un même personnage.
+
+Ne mélange pas plusieurs visages différents en prétendant qu’il s’agit du même personnage.
+
+Ne remplace pas les personnages existants sans préserver les choix des utilisateurs.
+
+8. Personnalisation lors de la première ouverture
+
+Lors de la première inscription, l’utilisateur doit pouvoir :
+
+1. Découvrir l’univers ARC01.
+2. Choisir une apparence masculine ou féminine.
+3. Choisir son archétype.
+4. Sélectionner une variante de personnage disponible.
+5. Renseigner son pseudonyme.
+6. Sélectionner ses domaines de progression.
+7. Configurer ses activités.
+8. Définir ses objectifs.
+9. Accéder à son tableau de bord personnalisé.
+
+Utilise de grandes illustrations cinématiques lors de la sélection.
+
+Les personnages doivent être suffisamment visibles et détaillés.
+
+L’expérience doit ressembler à la création d’un personnage dans un RPG premium.
+
+Les utilisateurs existants ne doivent pas être obligés de recommencer leur parcours.
+
+Le choix d’apparence doit être enregistré durablement et modifiable depuis le profil.
+
+Il ne doit avoir aucune incidence arbitraire sur les capacités, les métiers ou les possibilités accessibles.
+
+9. Tableau de bord dynamique
+
+Améliore le tableau de bord en exploitant les nouvelles illustrations.
+
+Intègre :
+
+* Une bannière cinématique.
+* Le personnage réellement sélectionné.
+* Une salutation dynamique.
+* Le pseudonyme réel.
+* Le niveau.
+* Le rang.
+* L’XP.
+* La progression vers le prochain niveau.
+* Les missions du jour.
+* Les activités.
+* Les objectifs.
+* Les récompenses à venir.
+* Les statistiques pertinentes.
+
+La bannière doit fusionner naturellement avec le fond de l’application.
+
+Le personnage peut apparaître sur le côté droit de la bannière sur ordinateur, avec une zone sombre réservée au texte.
+
+Sur mobile, adapte le cadrage pour préserver le visage et la lisibilité.
+
+Ne code jamais en dur « Good afternoon, Ali » ou un autre prénom provenant des maquettes.
+
+La salutation doit s’adapter à l’heure locale, à la langue et au pseudonyme du compte connecté.
+
+Les valeurs d’XP, de niveau et de progression doivent provenir exclusivement des données réelles.
+
+10. Intégration de toutes les illustrations d’activités
+
+Tu m’as indiqué que certaines activités utilisaient actuellement le fond neutre ARC01 faute d’illustrations disponibles.
+
+Je te fournis désormais les références nécessaires.
+
+Intègre en priorité :
+
+Mode
+
+Illustrations d’ateliers de création, mannequins, vêtements, tissus, croquis et espaces de conception.
+
+Artisanat
+
+Illustrations d’ateliers, établis, outils, matériaux et travail manuel.
+
+Restauration
+
+Illustrations de cuisines professionnelles, restaurants contemporains, espaces culinaires et préparation de plats.
+
+Architecture
+
+Illustrations de plans, maquettes architecturales, bureaux de conception et bâtiments modernes.
+
+Nutrition
+
+Illustrations de repas équilibrés, ingrédients frais, préparation alimentaire et environnement de cuisine.
+
+Intègre également les autres catégories disponibles dans les banques :
+
+* Trading.
+* Finance.
+* Entrepreneuriat.
+* E-commerce.
+* Parfumerie.
+* Technologie.
+* Programmation.
+* Médecine.
+* Droit.
+* Éducation.
+* Création de contenu.
+* Photographie.
+* Immobilier.
+* Sport.
+* Bien-être.
+* Voyages.
+* Marketing.
+* Développement personnel.
+* Organisation.
+* Apprentissage.
+* Activités personnalisées.
+
+Chaque activité doit utiliser une illustration pertinente.
+
+Les images doivent être intégrées aux cartes à l’aide de dégradés et de masques permettant de conserver une excellente lisibilité.
+
+11. Activités entièrement dynamiques
+
+ATTENTION : les activités visibles dans mes maquettes sont des exemples.
+
+Ne reproduis pas mes activités personnelles pour tous les utilisateurs.
+
+Si une personne choisit la parfumerie, affiche une illustration liée aux parfums.
+
+Si elle choisit la restauration, affiche un restaurant ou une cuisine professionnelle.
+
+Si elle choisit l’architecture, affiche un environnement architectural.
+
+Si elle choisit la programmation, affiche un environnement informatique.
+
+Si elle choisit une activité personnalisée, recherche une correspondance dans le registre des catégories disponibles.
+
+Si aucune correspondance pertinente n’existe, utilise une illustration professionnelle générique ou un fond neutre ARC01.
+
+Permets également, si cela est compatible avec le système existant, d’importer une image personnalisée pour une activité.
+
+Les composants doivent être génériques.
+
+Ne crée pas une carte codée spécifiquement pour chaque métier.
+
+Le titre, l’illustration, les objectifs, les statistiques et les quêtes doivent être alimentés dynamiquement.
+
+12. Banque d’illustrations des différents Arcs
+
+Chaque Arc doit posséder sa propre ambiance graphique.
+
+Career Arc
+
+* Quartiers d’affaires.
+* Bureaux.
+* Espaces de travail.
+* Environnements entrepreneuriaux.
+* Personnages en situation professionnelle.
+* Projets et activités personnalisés.
+
+Physical Arc
+
+* Salles de sport.
+* Rings de boxe.
+* Centres d’entraînement.
+* Pistes de course.
+* Environnements sportifs.
+* Personnages en entraînement.
+
+Knowledge Arc
+
+* Bibliothèques.
+* Universités.
+* Bureaux d’étude.
+* Livres.
+* Ordinateurs.
+* Personnages en apprentissage.
+
+Mental Arc
+
+* Horizons.
+* Paysages silencieux.
+* Espaces contemplatifs.
+* Architecture minimaliste.
+* Environnements de concentration.
+
+Lifestyle Arc
+
+* Appartements.
+* Voyages.
+* Villes internationales.
+* Terrasses.
+* Espaces naturels.
+* Environnements personnels.
+
+Autres Arcs existants
+
+Adapte les illustrations aux domaines réellement présents dans le projet.
+
+Ne crée pas de doublons et ne supprime pas les catégories existantes simplement parce qu’elles ne figurent pas dans les maquettes.
+
+13. Refonte complète des quêtes
+
+Les quêtes doivent devenir beaucoup plus immersives.
+
+Chaque catégorie doit posséder une identité graphique adaptée.
+
+Quêtes quotidiennes
+
+Illustrations de préparation, de routines, de planning et de début de journée.
+
+Quêtes professionnelles
+
+Illustrations de bureaux, d’activités professionnelles et de personnages concentrés sur leurs objectifs.
+
+Quêtes sportives
+
+Illustrations d’entraînement, de musculation, de boxe, de course ou d’autres sports selon l’activité réelle.
+
+Quêtes d’apprentissage
+
+Illustrations de lecture, d’étude, de recherche et de développement des connaissances.
+
+Quêtes personnelles
+
+Illustrations de bien-être, d’organisation, de réflexion et de développement personnel.
+
+Quêtes personnalisées
+
+Illustrations correspondant à l’activité ou au domaine choisi.
+
+Quêtes récurrentes
+
+Illustrations de calendrier, de routines et de régularité.
+
+Objectifs à long terme
+
+Illustrations d’horizons, de sommets, de projets et d’accomplissements.
+
+Quêtes principales
+
+Utilise des bannières plus importantes et cinématiques.
+
+Quêtes secondaires
+
+Utilise des cartes plus compactes et fonctionnelles.
+
+Les illustrations doivent renforcer la narration sans gêner la lecture des informations.
+
+14. Interface détaillée d’une quête
+
+Lorsque l’utilisateur ouvre une quête, affiche une véritable fiche immersive.
+
+Elle doit comprendre, selon les données disponibles :
+
+* Une bannière contextuelle.
+* Le nom de la quête.
+* Son domaine.
+* Sa catégorie.
+* Sa description.
+* Son objectif.
+* Son échéance.
+* Sa difficulté si elle existe.
+* Les sous-tâches.
+* Les conditions de validation.
+* La progression.
+* L’XP à obtenir.
+* Les récompenses.
+* Les actions disponibles.
+
+Adapte l’illustration au personnage et au contexte de la quête.
+
+Une quête sportive ne doit pas afficher un personnage dans un bureau de trading.
+
+Une quête professionnelle ne doit pas afficher une illustration de musculation sans rapport avec l’objectif.
+
+Une quête liée à un métier spécifique doit utiliser une illustration de ce métier lorsqu’elle est disponible.
+
+Préserve intégralement les mécanismes de validation existants.
+
+15. États visuels des quêtes
+
+Crée une distinction visuelle claire entre les différents états.
+
+Disponible
+
+Carte sobre, illustration visible et bouton d’accès.
+
+En cours
+
+Accent bleu acier, barre de progression et mise en évidence de l’étape actuelle.
+
+Terminée
+
+Coche élégante, accent vert discret et indication des récompenses obtenues.
+
+Verrouillée
+
+Illustration légèrement assombrie, cadenas et conditions de déblocage.
+
+Expirée
+
+Présentation neutre et indication claire de son état.
+
+Quête principale accomplie
+
+Animation cinématique légère et récapitulatif des résultats.
+
+N’utilise pas les mêmes effets lumineux pour tous les états.
+
+Les états doivent être immédiatement compréhensibles, même sans couleur.
+
+16. Quest Journey — Parcours narratif
+
+Je souhaite améliorer la représentation du parcours de progression des quêtes.
+
+Lorsque le système existant le permet, représente les étapes sous forme de timeline illustrée.
+
+Chaque étape peut disposer :
+
+* D’une illustration.
+* D’un titre.
+* D’une description.
+* D’un indicateur de progression.
+* De conditions de déblocage.
+* De récompenses.
+* D’un état visuel.
+
+L’étape actuelle doit être mise en avant.
+
+Les étapes précédentes doivent rester consultables.
+
+Les étapes futures doivent donner envie de progresser sans présenter de fausses informations.
+
+Utilise des connexions graphiques discrètes entre les étapes.
+
+Ne transforme pas arbitrairement toutes les quêtes en parcours linéaires si elles sont actuellement indépendantes.
+
+17. Progression visuelle des personnages
+
+Exploite les banques d’images présentant les quatre grandes phases de progression :
+
+FOUNDATION
+
+Construction des bases.
+
+Univers visuel :
+
+* Appartement de départ.
+* Bureau personnel.
+* Préparation.
+* Premiers entraînements.
+* Apprentissage.
+* Organisation.
+
+EVOLUTION
+
+Développement et progression.
+
+Univers visuel :
+
+* Travail régulier.
+* Entraînement.
+* Étude.
+* Développement des compétences.
+* Environnements plus structurés.
+
+MASTERY
+
+Maîtrise et accomplissement.
+
+Univers visuel :
+
+* Personnage plus assuré.
+* Environnement professionnel abouti.
+* Expertise.
+* Performance.
+* Confiance.
+
+ASCENSION
+
+Nouvelle étape et accomplissement majeur.
+
+Univers visuel :
+
+* Horizons.
+* Sommets.
+* Villes panoramiques.
+* Lumière naturelle.
+* Environnements symbolisant la progression.
+
+Ces phases sont des orientations graphiques.
+
+Fais-les correspondre aux niveaux et aux rangs réellement présents dans ARC01.
+
+Ne modifie pas arbitrairement les seuils d’XP.
+
+Ne réinitialise pas la progression existante.
+
+Les illustrations doivent évoluer en fonction de la progression réelle et non du simple temps passé sur l’application.
+
+18. Progression spécifique aux quatre archétypes
+
+Chaque archétype doit disposer de son propre parcours visuel.
+
+The Hunter
+
+Foundation : préparation et premières habitudes.
+
+Evolution : entraînement et discipline.
+
+Mastery : maîtrise physique et confiance.
+
+Ascension : dépassement et accomplissement.
+
+The Strategist
+
+Foundation : apprentissage et organisation.
+
+Evolution : travail et développement des projets.
+
+Mastery : expertise et environnement professionnel.
+
+Ascension : accomplissement et vision à long terme.
+
+The Ascendant
+
+Foundation : réflexion et découverte.
+
+Evolution : étude et développement personnel.
+
+Mastery : équilibre et connaissance.
+
+Ascension : élévation et nouvelle perspective.
+
+The Rebel
+
+Foundation : exploration et créativité.
+
+Evolution : développement de projets personnels.
+
+Mastery : indépendance et maîtrise créative.
+
+Ascension : liberté et accomplissement.
+
+Prévois ces variantes pour les personnages masculins et féminins lorsque les assets correspondants sont disponibles.
+
+Ne limite jamais les activités accessibles en fonction de l’archétype sélectionné.
+
+19. Lieux de carrière et environnements évolutifs
+
+Exploite la nouvelle banque d’images des lieux.
+
+Les lieux doivent être adaptés aux activités et aux objectifs de chaque utilisateur.
+
+Parcours entrepreneurial
+
+* Appartement de départ.
+* Home office.
+* Bureau professionnel.
+* Espace de coworking.
+* Siège d’entreprise.
+* Quartier d’affaires.
+* Campus professionnel.
+
+Parcours étudiant
+
+* Chambre d’étude.
+* Bureau personnel.
+* Bibliothèque.
+* Université.
+* Environnement professionnel.
+
+Parcours sportif
+
+* Entraînement à domicile.
+* Home gym.
+* Salle de sport.
+* Centre d’entraînement.
+* Arène de compétition.
+* Centre d’élite.
+
+Parcours créatif
+
+* Studio personnel.
+* Atelier créatif.
+* Studio professionnel.
+* Agence.
+* Espace de production.
+
+Lieux transversaux
+
+* Appartement.
+* Ville moderne.
+* Penthouse.
+* Maison contemporaine.
+* Centre de bien-être.
+* Retraite en pleine nature.
+* Destination internationale.
+* Terrasse panoramique.
+* Espace de contemplation.
+
+Les parcours ci-dessus sont des exemples narratifs.
+
+Préserve les lieux déjà présents dans le projet et leurs conditions de déblocage.
+
+Ne force pas un étudiant, un sportif ou un artisan à suivre un parcours entrepreneurial.
+
+Permets aux lieux de s’adapter aux activités configurées par l’utilisateur.
+
+20. Interface des lieux
+
+Chaque lieu doit posséder une carte immersive comprenant :
+
+* Une illustration de qualité.
+* Son nom.
+* Sa description.
+* Son état.
+* Ses conditions d’accès.
+* Sa progression.
+* Les quêtes associées.
+* Les récompenses disponibles.
+
+Lorsqu’un lieu est verrouillé, affiche une version légèrement assombrie de son illustration.
+
+Lorsqu’un lieu est débloqué, présente une animation discrète et un écran de découverte.
+
+Lorsqu’un utilisateur consulte un lieu, utilise une bannière plus large pour renforcer l’immersion.
+
+Ne présente jamais un lieu virtuellement débloqué comme un lieu réellement visité ou possédé.
+
+21. Récompenses et coffres
+
+Exploite les illustrations de récompenses fournies.
+
+Prévois des représentations graphiques pour :
+
+* Récompenses d’XP.
+* Coffres.
+* Cristaux.
+* Badges.
+* Trophées.
+* Titres.
+* Cadres d’avatar.
+* Tenues.
+* Fonds d’écran.
+* Illustrations déblocables.
+* Éléments cosmétiques.
+
+Les récompenses communes doivent rester sobres.
+
+Les récompenses rares peuvent utiliser un accent bleu lumineux.
+
+Les récompenses exceptionnelles peuvent utiliser un accent champagne discret.
+
+Conserve les règles de récompense existantes.
+
+Ne crée pas de nouvelle monnaie, de système de hasard payant ou de mécanique économique non autorisée.
+
+22. Passage de niveau
+
+Le passage de niveau doit devenir un moment visuellement valorisant.
+
+Utilise les références de Level Up transmises.
+
+Prévois :
+
+* Une animation d’apparition.
+* Le nouveau niveau réel.
+* Un halo lumineux discret.
+* Une illustration contextuelle.
+* Les récompenses effectivement obtenues.
+* Les nouveaux éléments débloqués.
+* Un bouton permettant de poursuivre.
+
+Les passages de niveau ordinaires doivent rester rapides.
+
+Les étapes majeures peuvent bénéficier d’une présentation plus cinématique.
+
+Ne déclenche jamais une animation de passage de niveau si aucun changement réel n’a eu lieu.
+
+Empêche la répétition de l’animation à chaque rechargement de page.
+
+23. Rangs et accomplissements
+
+Améliore visuellement les rangs existants.
+
+Utilise des emblèmes, des étoiles, des symboles géométriques et des badges métalliques sobres.
+
+Crée une hiérarchie visuelle cohérente entre les différents rangs.
+
+Ne modifie pas les noms, les seuils ou les conditions existantes sans justification.
+
+Les accomplissements doivent disposer d’une illustration adaptée à leur catégorie :
+
+* Discipline.
+* Sport.
+* Apprentissage.
+* Régularité.
+* Productivité.
+* Carrière.
+* Créativité.
+* Objectifs personnels.
+* Accomplissements majeurs.
+
+Les badges doivent rester reconnaissables même lorsqu’ils sont affichés en petit format.
+
+24. Boutique et personnalisation
+
+Améliore la présentation de la boutique et des éléments cosmétiques si ces modules existent déjà.
+
+Utilise les nouvelles ressources pour présenter :
+
+* Les cadres d’avatar.
+* Les tenues.
+* Les apparences.
+* Les fonds d’écran.
+* Les illustrations.
+* Les badges.
+* Les titres.
+
+Chaque élément doit afficher ses véritables conditions d’obtention.
+
+Prévois une prévisualisation avant la sélection ou l’achat lorsque cela est compatible avec le système existant.
+
+Les éléments purement cosmétiques ne doivent pas modifier arbitrairement les statistiques du personnage.
+
+25. Fonds d’écran et atmosphères
+
+Intègre des fonds graphiques différents selon le contexte :
+
+* Horizon planétaire.
+* Ciel nocturne.
+* Montagnes.
+* Ville contemporaine.
+* Architecture moderne.
+* Lumière de l’aube.
+* Dégradés abstraits.
+* Environnements professionnels.
+* Espaces contemplatifs.
+
+Les fonds doivent rester suffisamment sombres pour préserver la lisibilité.
+
+Évite d’utiliser la même image sur toutes les pages.
+
+Ne surcharge pas les écrans de gestion, les formulaires ou les calendriers.
+
+Les illustrations doivent être utilisées principalement là où elles apportent une réelle valeur narrative.
+
+26. Animations et micro-interactions
+
+Ajoute des animations discrètes pour :
+
+* La validation d’une mission.
+* Le gain d’XP.
+* Le remplissage d’une barre de progression.
+* Le passage de niveau.
+* Le déblocage d’un lieu.
+* L’obtention d’un badge.
+* Le changement de rang.
+* La découverte d’une récompense.
+* La sélection d’un personnage.
+* Les transitions entre pages.
+
+Les animations doivent être fluides et rapides.
+
+Évite les animations permanentes, les particules excessives et les effets gourmands en batterie.
+
+Respecte prefers-reduced-motion.
+
+Les animations ne doivent jamais empêcher l’utilisateur d’accéder rapidement à ses fonctionnalités.
+
+27. Système intelligent de sélection des images
+
+Crée un véritable moteur de sélection contextuelle des assets.
+
+Chaque image doit pouvoir être associée à des métadonnées :
+
+* Identifiant.
+* Chemin.
+* Type de ressource.
+* Domaine.
+* Activité.
+* Catégorie de quête.
+* Apparence du personnage.
+* Archétype.
+* Variante.
+* Phase de progression.
+* Lieu.
+* Rareté.
+* Format.
+* Position de cadrage.
+
+Le système doit sélectionner automatiquement la ressource la plus pertinente.
+
+Ordre de priorité recommandé :
+
+1. Illustration personnalisée choisie par l’utilisateur.
+2. Illustration correspondant exactement au personnage et au contexte.
+3. Illustration correspondant à l’activité.
+4. Illustration correspondant au domaine.
+5. Illustration générique ARC01.
+
+Si une ressource manque, ne bloque jamais l’interface.
+
+Ne remplace pas une illustration féminine manquante par un personnage masculin sans rapport.
+
+Utilise plutôt un environnement neutre cohérent.
+
+28. Optimisation des images
+
+Les banques fournies contiennent des planches de référence et des illustrations de différentes dimensions.
+
+Extrais les ressources utilisables proprement.
+
+Optimise-les en WebP ou AVIF lorsque cela est pertinent.
+
+Formats cibles pour les futures ressources HD :
+
+* Avatar : 512 × 512.
+* Portrait : 1080 × 1350.
+* Sélection : 1200 × 1600.
+* Bannière desktop : 1920 × 600 ou format adapté.
+* Illustration de quête : format horizontal.
+* Carte d’activité : format horizontal ou carré.
+* Fond mobile : format vertical.
+* Fond desktop : format panoramique.
+
+Ces dimensions sont des objectifs de qualité, pas une autorisation d’agrandir artificiellement des miniatures en prétendant obtenir de la HD.
+
+Préserve les proportions.
+
+Utilise des variantes responsive, du lazy loading et une mise en cache adaptée.
+
+Évite de charger toutes les illustrations au démarrage de l’application.
+
+29. Ergonomie mobile et ordinateur
+
+La version mobile est prioritaire.
+
+Vérifie :
+
+* Les cadrages des personnages.
+* La lisibilité des titres.
+* La navigation inférieure.
+* Les zones tactiles.
+* Les safe areas.
+* Les performances.
+* Le défilement.
+* Les fenêtres modales.
+* Les cartes de quêtes.
+* Les transitions.
+
+Sur ordinateur, exploite davantage l’espace disponible.
+
+Prévois :
+
+* Une sidebar cohérente.
+* Des bannières panoramiques.
+* Des grilles d’activités.
+* Des parcours de progression illustrés.
+* Des cartes de lieux plus détaillées.
+* Des statistiques complémentaires.
+
+Ne te contente pas d’étirer l’interface mobile.
+
+Les deux versions doivent conserver la même identité visuelle.
+
+30. États vides
+
+Les états vides doivent être aussi soignés que les pages complètes.
+
+Si aucune quête n’est disponible, affiche une illustration ou une icône sobre accompagnée d’une invitation à créer une quête.
+
+Si aucune activité n’est configurée, propose d’ajouter une activité.
+
+Si aucune statistique n’existe, explique comment commencer à progresser.
+
+Ne remplis jamais les espaces vides avec des données fictives.
+
+N’affiche pas mes projets personnels dans les comptes des nouveaux utilisateurs.
+
+31. Sécurité et intégrité des données
+
+Vérifie que les modifications graphiques n’affectent pas :
+
+* L’authentification.
+* Les sessions.
+* Les permissions.
+* La synchronisation.
+* Les données personnelles.
+* Les quêtes.
+* Les niveaux.
+* Les rangs.
+* Les récompenses.
+* Les statistiques.
+* Les activités.
+* Les objectifs.
+* Les préférences.
+* Les sauvegardes.
+
+Chaque utilisateur doit accéder uniquement à ses propres données.
+
+Si une migration est nécessaire, elle doit être non destructive, sauvegardée et testée.
+
+Ne place aucune clé secrète dans le code client.
+
+32. Ordre d’exécution
+
+Travaille dans cet ordre :
+
+Phase 1 : sauvegarde et audit complet.
+
+Phase 2 : inventaire des images existantes et nouvelles.
+
+Phase 3 : extraction et organisation des assets exploitables.
+
+Phase 4 : optimisation des ressources graphiques.
+
+Phase 5 : création du registre centralisé des illustrations.
+
+Phase 6 : intégration des personnages masculins et féminins.
+
+Phase 7 : intégration des activités manquantes.
+
+Phase 8 : amélioration du tableau de bord.
+
+Phase 9 : intégration des illustrations des différents Arcs.
+
+Phase 10 : refonte visuelle des quêtes.
+
+Phase 11 : intégration de la progression narrative.
+
+Phase 12 : intégration des lieux de carrière.
+
+Phase 13 : amélioration des récompenses, rangs et accomplissements.
+
+Phase 14 : intégration des animations.
+
+Phase 15 : optimisation mobile et desktop.
+
+Phase 16 : tests fonctionnels et visuels.
+
+Phase 17 : correction des régressions.
+
+Phase 18 : présentation de la version de préproduction.
+
+33. Tests obligatoires
+
+Teste plusieurs profils différents.
+
+Au minimum :
+
+* Un entrepreneur masculin.
+* Une étudiante.
+* Un sportif.
+* Une entrepreneuse dans la mode.
+* Un artisan.
+* Un restaurateur.
+* Un architecte.
+* Un utilisateur ayant une activité personnalisée.
+
+Vérifie que chaque profil bénéficie :
+
+* Du bon personnage.
+* Du bon pseudonyme.
+* Des bonnes illustrations.
+* Des bonnes activités.
+* Des bonnes quêtes.
+* Des bons lieux.
+* Des bonnes statistiques.
+* De la bonne progression.
+
+Teste également les ressources manquantes, les erreurs réseau, les changements de personnage et les modifications de profil.
+
+Vérifie que les anciennes données restent intactes.
+
+34. Critères de validation visuelle
+
+Le résultat doit correspondre aux maquettes transmises en matière de :
+
+* Palette.
+* Typographie.
+* Atmosphère.
+* Profondeur.
+* Composition.
+* Qualité des illustrations.
+* Hiérarchie visuelle.
+* Intégration des personnages.
+* Intégration des lieux.
+* Cohérence des quêtes.
+* Présentation de la progression.
+* Navigation.
+* Professionnalisme.
+
+Les illustrations doivent être de véritables ressources intégrées dans une interface fonctionnelle.
+
+Je ne veux pas de simples captures d’écran utilisées comme arrière-plan.
+
+Tous les boutons, textes, graphiques et indicateurs doivent être réellement codés.
+
+35. Rapport final obligatoire
+
+À la fin de ton intervention, fournis-moi :
+
+* La liste des fichiers modifiés.
+* La liste des assets intégrés.
+* Le nombre d’illustrations réellement exploitables.
+* Les activités disposant désormais d’une image.
+* Les personnages disponibles.
+* Les variantes masculines et féminines.
+* Les illustrations de quêtes intégrées.
+* Les illustrations de progression intégrées.
+* Les lieux intégrés.
+* Les récompenses intégrées.
+* Les éventuelles ressources manquantes.
+* Les ressources nécessitant une véritable version HD.
+* Les résultats des tests.
+* Les problèmes rencontrés.
+* Les captures d’écran mobile et desktop.
+* La procédure de restauration.
+
+Prépare également un inventaire des assets manquants indiquant leur catégorie, leur nom, leurs dimensions recommandées et le contexte dans lequel ils seront utilisés.
+
+Ne considère pas le travail terminé si certaines ressources sont simplement référencées dans le code sans être réellement disponibles.
+
+36. Vision finale
+
+ARC01 doit devenir une plateforme qui possède une identité visuelle fixe, mais un univers dynamique propre à chaque utilisateur.
+
+Chaque personne doit pouvoir construire son personnage, développer ses compétences, accomplir ses quêtes, faire évoluer ses activités, découvrir de nouveaux lieux et visualiser sa progression.
+
+Je veux que l’utilisateur ressente une évolution visuelle lorsqu’il progresse réellement dans sa vie.
+
+L’application doit conserver la simplicité d’un outil de productivité professionnel tout en proposant l’immersion et la satisfaction d’un RPG premium.
+
+Respecte les références graphiques à la lettre, adapte intelligemment leur contenu aux données réelles et préserve intégralement les fonctionnalités existantes.
+
+Ne te contente pas de me proposer des améliorations : réalise-les directement sur le projet dans la mesure de tes accès.
+
+ARC01
+
+DISCIPLINE. EVOLUTION. MASTERY. FREEDOM.

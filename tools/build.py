@@ -15,4 +15,10 @@ html = re.sub(r'<!--@inline:([\w./-]+)-->', inline, tpl)
 html = re.sub(r'@data:([\w./-]+)', lambda m: open(os.path.join(ROOT, m.group(1)), encoding='utf-8').read().strip(), html)
 os.makedirs(os.path.dirname(out), exist_ok=True)
 open(out, 'w', encoding='utf-8').write(html)
+# Mode fichiers : les images du registre sont servies à côté de index.html
+if '--single' not in sys.argv:
+    import shutil
+    dst = os.path.join(os.path.dirname(out), 'assets', 'arc01')
+    if os.path.exists(dst): shutil.rmtree(dst)
+    shutil.copytree(os.path.join(ROOT, 'assets', 'arc01'), dst, ignore=shutil.ignore_patterns('_legacy*'))
 print(out, len(html.encode()), 'bytes', hashlib.sha256(html.encode()).hexdigest()[:16])

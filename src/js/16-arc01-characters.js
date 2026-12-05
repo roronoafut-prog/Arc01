@@ -35,7 +35,7 @@
      on y place l'illustration « figure » de chaque apparence, sans toucher aux autres données. */
   window.PATH_ORDER.forEach(function (p) {
     ['male', 'female'].forEach(function (g) {
-      var r = get({ gender: g, path: p, context: 'figure', rank: 'E' });
+      var r = get({ gender: g, path: p, context: 'selection' });
       if (!r.legacy && C[p] && C[p][g]) C[p][g].E = r.src;
     });
   });

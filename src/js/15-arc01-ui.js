@@ -23,7 +23,13 @@
   }
   /* Remplace l'illustration de Voie si le joueur a choisi un avatar ARC01. */
   function avatarImg(state) {
-    var id = avatarId(state); if (!id) return '';
+    var id = avatarId(state);
+    if (!id) {   // pas d'avatar de collection : illustration de phase (Foundation → Ascension) selon le rang RÉEL
+      var g = state.character && state.character.appearance, p = (state.character && state.character.path) || 'hunter';
+      if (!g || !window.ARC01Art) return '';
+      var r = window.ARC01Art.get({ gender: g, path: p, context: 'figure', rank: (state.progress && state.progress.rank) || 'E' });
+      return r.src && !r.legacy ? '<img class="charimg arc01-av arc01-phase" src="' + r.src + '" alt="" draggable="false" data-phase="' + (r.format || '') + '">' : '';
+    }
     var it = window.ARC01_AVATARS.items[id];
     return '<img class="charimg arc01-av" src="' + it.full + '" alt="' + esc(it.name) + '" draggable="false">';
   }
@@ -182,7 +188,7 @@
     var V = window.ARC01Views, acts = ((st.arc01 && st.arc01.activities) || []).filter(function (x) { return x.status !== 'archived'; });
     var actSec;
     if (!acts.length) {
-      actSec = '<section class="v4-card vx-empty fadein d2"><h2 class="v4-h sm">' + e(t.actEmptyT) + '</h2><p>' + e(t.actEmptyS) + '</p><button class="btn" data-gtab="activities">' + e(t.actStart) + '</button></section>';
+      actSec = '<section class="v4-card vx-empty fadein d2">' + (aref('e:empty-box') ? '<img class="vx-empty-img" src="' + aref('e:empty-box') + '" alt="" loading="lazy">' : '') + '<h2 class="v4-h sm">' + e(t.actEmptyT) + '</h2><p>' + e(t.actEmptyS) + '</p><button class="btn" data-gtab="activities">' + e(t.actStart) + '</button></section>';
     } else {
       actSec = '<section class="v4-sec fadein d2"><div class="v4-sech"><h2 class="v4-h">' + e(t.myActs) + '</h2><button class="v4-link" data-gtab="activities">' + e(t.manage) + IC.arrow + '</button></div><div class="vx-hscroll">' +
         acts.map(function (x) {
@@ -209,7 +215,7 @@
     var nDone = occs.filter(function (o) { return a.occState(o) === 'completed'; }).length;
     var head = function (title, right) { return '<div class="v4-sech"><h2 class="v4-h">' + e(title) + '</h2>' + right + '</div>'; };
     var missions = '<section class="v4-sec fadein d2">' + head(t.missions, '<button class="v4-link" data-gtab="calendar">' + nDone + ' / ' + occs.length + ' · ' + e(t.seeall) + IC.arrow + '</button>') +
-      '<div class="v4-list">' + (occs.length ? occs.map(row).join('') : '<div class="v4-empty">' + e(T('today_empty')) + '</div>') + '</div></section>';
+      '<div class="v4-list">' + (occs.length ? occs.map(row).join('') : '<div class="v4-empty">' + (aref('e:empty-checklist') ? '<img class="vx-empty-img" src="' + aref('e:empty-checklist') + '" alt="" loading="lazy">' : '') + e(T('today_empty')) + '</div>') + '</div></section>';
     var aw = a.awaitingScan();
     var confirm = aw.length ? '<section class="v4-sec fadein d2">' + head(t.confirm, '<span class="v4-pill">' + aw.length + '</span>') +
       '<p class="v4-note">' + e(T('confirm_sub')) + '</p><div class="v4-list">' + aw.slice(0, 2).map(row).join('') + '</div>' +
@@ -239,5 +245,25 @@
       actSec + '<div class="v4-grid"><div class="v4-col">' + confirm + missions + reward + '</div><div class="v4-col">' + arc + stats + guide + '</div></div></div>' +
       a.bottomNav() + a.checkinOverlay() + '</div>';
   }
-  window.ARC01UI = { ARCS: ARCS, avatarImg: avatarImg, activeCard: activeCard, picker: picker, dashboard: dashboard, streakDays: streakDays, genderArt: genderArt, landingArt: landingArt, LAND: LAND, personalization: personalization };
+
+  /* Bannière de quête (check-in) : catégorie déduite du domaine ; jamais de personnage du mauvais genre */
+  var QCAT = { physical: 'sport', health: 'personal', intellect: 'learning', career: 'professional', creativity: 'custom', spiritual: 'personal' };
+  var QFEM = { sport: 'act:sport', learning: 'q:quest-study-f', professional: 'act:office', personal: 'bg:hero-female-sit', daily: 'bg:hero-female-city', longterm: 'p:prog-path' };
+  function aref(k) {
+    var R = window.ARC01_ASSETS || {}, p = k.split(':');
+    return ({ act: R.activities, env: R.env, q: R.quests, bg: R.backgrounds, p: R.progression, qc: R.questCategories, r: R.rewards, e: R.empty }[p[0]] || {})[p[1]] || '';
+  }
+  function questBanner(st, area, meta) {
+    var cat = meta && meta.prayerKey ? 'personal' : ((area && QCAT[area.id]) || 'daily');
+    var g = st.character && st.character.appearance, src = '';
+    var R = window.ARC01_ASSETS || {};
+    if (g === 'female' && QFEM[cat]) src = aref(QFEM[cat]); else src = (R.questCategories || {})[cat] || '';
+    return src ? '<div class="q-banner" aria-hidden="true"><img src="' + src + '" alt="" loading="lazy"></div>' : '';
+  }
+  function levelUpArt(st) {
+    var g = st.character && st.character.appearance, k = g === 'female' ? 'level-halo-f' : (g === 'male' ? 'level-halo-m' : 'level-summit');
+    var src = ((window.ARC01_ASSETS || {}).progression || {})[k];
+    return src ? '<div class="lu-art" aria-hidden="true"><img src="' + src + '" alt=""></div>' : '';
+  }
+  window.ARC01UI = { ARCS: ARCS, avatarImg: avatarImg, activeCard: activeCard, picker: picker, dashboard: dashboard, streakDays: streakDays, questBanner: questBanner, levelUpArt: levelUpArt, aref: aref, genderArt: genderArt, landingArt: landingArt, LAND: LAND, personalization: personalization };
 })();

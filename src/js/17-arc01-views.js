@@ -54,40 +54,42 @@
      family : parcours de lieux ; area : domaine (stat) ; img : clé visuelle ; ev : catégorie d'événement calendrier ;
      q : modèles de quêtes [titre fr, titre en, durée min] — proposés, jamais imposés. */
   var CATS = {
-    trading:      { fr: 'Trading', en: 'Trading', family: 'business', area: 'career', img: 'loc:trading', ev: 'work', q: [['Analyser les marchés', 'Analyze the markets', 30], ['Mettre à jour son journal de trading', 'Update your trading journal', 20], ['Étudier une stratégie', 'Study a strategy', 45]] },
-    finance:      { fr: 'Finance & investissement', en: 'Finance & investing', family: 'business', area: 'career', img: 'loc:investissement', ev: 'work', q: [['Faire le point sur son budget', 'Review your budget', 30], ['Étudier un placement', 'Research an investment', 45]] },
-    entrepreneur: { fr: 'Entrepreneuriat', en: 'Entrepreneurship', family: 'business', area: 'career', img: 'loc:business', ev: 'work', q: [['Avancer sur son business plan', 'Work on your business plan', 60], ['Contacter un prospect', 'Reach out to a prospect', 20]] },
-    ecommerce:    { fr: 'E-commerce', en: 'E-commerce', family: 'business', area: 'career', img: 'loc:business', ev: 'work', q: [['Développer sa boutique', 'Grow your store', 60], ['Analyser ses ventes', 'Review your sales', 30]] },
-    perfume:      { fr: 'Parfumerie', en: 'Perfumery', family: 'creative', area: 'creativity', img: 'loc:parfums', ev: 'project', q: [['Travailler une formule', 'Work on a formula', 60], ['Préparer une collection', 'Prepare a collection', 60]] },
-    realestate:   { fr: 'Immobilier', en: 'Real estate', family: 'business', area: 'career', img: 'loc:investissement', ev: 'work', q: [['Analyser une annonce', 'Analyze a listing', 30], ['Planifier une visite', 'Plan a viewing', 20]] },
-    tech:         { fr: 'Développement informatique', en: 'Software development', family: 'business', area: 'career', img: 'loc:business', ev: 'project', q: [['Coder une fonctionnalité', 'Ship a feature', 90], ['Apprendre un concept technique', 'Learn a technical concept', 45]] },
-    studies:      { fr: 'Études', en: 'Studies', family: 'study', area: 'intellect', img: 'arc:academic', ev: 'study', q: [['Réviser un chapitre', 'Review a chapter', 60], ['Préparer un examen', 'Prepare an exam', 90], ['Organiser son planning de révision', 'Plan your revision schedule', 20]] },
-    medicine:     { fr: 'Médecine', en: 'Medicine', family: 'study', area: 'intellect', img: 'arc:academic', ev: 'study', q: [['Réviser un module', 'Review a module', 90], ['Faire une série de QCM', 'Do a set of practice questions', 45]] },
-    law:          { fr: 'Droit', en: 'Law', family: 'study', area: 'intellect', img: 'arc:academic', ev: 'study', q: [['Ficher un arrêt', 'Brief a case', 45], ['Réviser un cours', 'Review a lecture', 60]] },
-    languages:    { fr: 'Langues', en: 'Languages', family: 'study', area: 'intellect', img: 'arc:academic', ev: 'learning', q: [['Session de vocabulaire', 'Vocabulary session', 20], ['Écouter un podcast dans la langue', 'Listen to a podcast in the language', 30]] },
-    sport:        { fr: 'Sport & musculation', en: 'Sport & training', family: 'sport', area: 'physical', img: 'arc:physical', ev: null, q: [['Terminer sa séance', 'Finish your session', 60], ['Suivre son programme', 'Follow your program', 60]] },
-    combat:       { fr: 'Sports de combat', en: 'Combat sports', family: 'sport', area: 'physical', img: 'arc:physical', ev: null, q: [['Entraînement technique', 'Technique training', 60], ['Travail cardio', 'Conditioning work', 45]] },
-    nutrition:    { fr: 'Nutrition', en: 'Nutrition', family: 'sport', area: 'health', img: null, ev: null, q: [['Préparer ses repas', 'Prep your meals', 45]] },
-    content:      { fr: 'Création de contenu', en: 'Content creation', family: 'creative', area: 'creativity', img: 'arc:creative', ev: 'project', q: [['Tourner une vidéo', 'Film a video', 60], ['Monter un contenu', 'Edit a piece of content', 90]] },
-    photo:        { fr: 'Photographie', en: 'Photography', family: 'creative', area: 'creativity', img: 'arc:creative', ev: 'project', q: [['Organiser un shooting', 'Plan a shoot', 30], ['Retoucher une série', 'Edit a series', 60]] },
-    fashion:      { fr: 'Mode', en: 'Fashion', family: 'creative', area: 'creativity', img: null, ev: 'project', q: [['Concevoir une pièce', 'Design a piece', 90], ['Préparer une campagne', 'Prepare a campaign', 60]] },
-    marketing:    { fr: 'Marketing', en: 'Marketing', family: 'business', area: 'career', img: 'arc:creative', ev: 'work', q: [['Préparer une campagne', 'Prepare a campaign', 60], ['Analyser ses résultats', 'Review your results', 30]] },
-    craft:        { fr: 'Artisanat', en: 'Craft', family: 'craft', area: 'creativity', img: null, ev: 'project', q: [['Avancer sur une pièce', 'Work on a piece', 90]] },
-    food:         { fr: 'Restauration', en: 'Food & restaurant', family: 'craft', area: 'career', img: null, ev: 'work', q: [['Tester une recette', 'Test a recipe', 60]] },
-    architecture: { fr: 'Architecture', en: 'Architecture', family: 'craft', area: 'creativity', img: null, ev: 'project', q: [['Avancer sur un plan', 'Work on a plan', 90]] },
-    travel:       { fr: 'Voyage', en: 'Travel', family: 'business', area: 'career', img: 'loc:voyage', ev: null, q: [['Préparer son prochain voyage', 'Plan your next trip', 30]] },
-    wellbeing:    { fr: 'Bien-être', en: 'Well-being', family: 'calm', area: 'spiritual', img: 'arc:mindfulness', ev: 'selfcare', q: [['Moment de calme', 'Quiet time', 20]] },
-    other:        { fr: 'Autre', en: 'Other', family: 'craft', area: null, img: null, ev: 'project', q: [] }
+    trading:      { fr: 'Trading', en: 'Trading', family: 'business', area: 'career', img: 'env:trading-desk', ev: 'work', q: [['Analyser les marchés', 'Analyze the markets', 30], ['Mettre à jour son journal de trading', 'Update your trading journal', 20], ['Étudier une stratégie', 'Study a strategy', 45]] },
+    finance:      { fr: 'Finance & investissement', en: 'Finance & investing', family: 'business', area: 'career', img: 'act:finance', ev: 'work', q: [['Faire le point sur son budget', 'Review your budget', 30], ['Étudier un placement', 'Research an investment', 45]] },
+    entrepreneur: { fr: 'Entrepreneuriat', en: 'Entrepreneurship', family: 'business', area: 'career', img: 'act:entrepreneurship', ev: 'work', q: [['Avancer sur son business plan', 'Work on your business plan', 60], ['Contacter un prospect', 'Reach out to a prospect', 20]] },
+    ecommerce:    { fr: 'E-commerce', en: 'E-commerce', family: 'business', area: 'career', img: 'act:ecommerce', ev: 'work', q: [['Développer sa boutique', 'Grow your store', 60], ['Analyser ses ventes', 'Review your sales', 30]] },
+    perfume:      { fr: 'Parfumerie', en: 'Perfumery', family: 'creative', area: 'creativity', img: 'env:perfume-lab', ev: 'project', q: [['Travailler une formule', 'Work on a formula', 60], ['Préparer une collection', 'Prepare a collection', 60]] },
+    realestate:   { fr: 'Immobilier', en: 'Real estate', family: 'business', area: 'career', img: 'act:realestate', ev: 'work', q: [['Analyser une annonce', 'Analyze a listing', 30], ['Planifier une visite', 'Plan a viewing', 20]] },
+    tech:         { fr: 'Développement informatique', en: 'Software development', family: 'business', area: 'career', img: 'act:technology', ev: 'project', q: [['Coder une fonctionnalité', 'Ship a feature', 90], ['Apprendre un concept technique', 'Learn a technical concept', 45]] },
+    studies:      { fr: 'Études', en: 'Studies', family: 'study', area: 'intellect', img: 'act:education', ev: 'study', q: [['Réviser un chapitre', 'Review a chapter', 60], ['Préparer un examen', 'Prepare an exam', 90], ['Organiser son planning de révision', 'Plan your revision schedule', 20]] },
+    medicine:     { fr: 'Médecine', en: 'Medicine', family: 'study', area: 'intellect', img: 'act:medicine', ev: 'study', q: [['Réviser un module', 'Review a module', 90], ['Faire une série de QCM', 'Do a set of practice questions', 45]] },
+    law:          { fr: 'Droit', en: 'Law', family: 'study', area: 'intellect', img: 'act:law', ev: 'study', q: [['Ficher un arrêt', 'Brief a case', 45], ['Réviser un cours', 'Review a lecture', 60]] },
+    languages:    { fr: 'Langues', en: 'Languages', family: 'study', area: 'intellect', img: 'act:education', ev: 'learning', q: [['Session de vocabulaire', 'Vocabulary session', 20], ['Écouter un podcast dans la langue', 'Listen to a podcast in the language', 30]] },
+    sport:        { fr: 'Sport & musculation', en: 'Sport & training', family: 'sport', area: 'physical', img: 'act:sport', ev: null, q: [['Terminer sa séance', 'Finish your session', 60], ['Suivre son programme', 'Follow your program', 60]] },
+    combat:       { fr: 'Sports de combat', en: 'Combat sports', family: 'sport', area: 'physical', img: 'env:boxing-ring', ev: null, q: [['Entraînement technique', 'Technique training', 60], ['Travail cardio', 'Conditioning work', 45]] },
+    nutrition:    { fr: 'Nutrition', en: 'Nutrition', family: 'sport', area: 'health', img: 'act:nutrition', ev: null, q: [['Préparer ses repas', 'Prep your meals', 45]] },
+    content:      { fr: 'Création de contenu', en: 'Content creation', family: 'creative', area: 'creativity', img: 'act:creativity', ev: 'project', q: [['Tourner une vidéo', 'Film a video', 60], ['Monter un contenu', 'Edit a piece of content', 90]] },
+    photo:        { fr: 'Photographie', en: 'Photography', family: 'creative', area: 'creativity', img: 'act:photography', ev: 'project', q: [['Organiser un shooting', 'Plan a shoot', 30], ['Retoucher une série', 'Edit a series', 60]] },
+    fashion:      { fr: 'Mode', en: 'Fashion', family: 'creative', area: 'creativity', img: 'act:fashion', ev: 'project', q: [['Concevoir une pièce', 'Design a piece', 90], ['Préparer une campagne', 'Prepare a campaign', 60]] },
+    marketing:    { fr: 'Marketing', en: 'Marketing', family: 'business', area: 'career', img: 'env:creative-desk', ev: 'work', q: [['Préparer une campagne', 'Prepare a campaign', 60], ['Analyser ses résultats', 'Review your results', 30]] },
+    craft:        { fr: 'Artisanat', en: 'Craft', family: 'craft', area: 'creativity', img: 'act:craft', ev: 'project', q: [['Avancer sur une pièce', 'Work on a piece', 90]] },
+    food:         { fr: 'Restauration', en: 'Food & restaurant', family: 'food', area: 'career', img: 'act:restaurant', ev: 'work', q: [['Tester une recette', 'Test a recipe', 60]] },
+    architecture: { fr: 'Architecture', en: 'Architecture', family: 'archi', area: 'creativity', img: 'act:architecture', ev: 'project', q: [['Avancer sur un plan', 'Work on a plan', 90]] },
+    travel:       { fr: 'Voyage', en: 'Travel', family: 'business', area: 'career', img: 'act:travel', ev: null, q: [['Préparer son prochain voyage', 'Plan your next trip', 30]] },
+    wellbeing:    { fr: 'Bien-être', en: 'Well-being', family: 'calm', area: 'spiritual', img: 'act:wellness', ev: 'selfcare', q: [['Moment de calme', 'Quiet time', 20]] },
+    other:        { fr: 'Autre', en: 'Other', family: 'craft', area: null, img: 'act:planning', ev: 'project', q: [] }
   };
   var CAT_ORDER = ['trading', 'finance', 'entrepreneur', 'ecommerce', 'realestate', 'tech', 'marketing', 'studies', 'medicine', 'law', 'languages', 'sport', 'combat', 'nutrition', 'content', 'photo', 'fashion', 'perfume', 'craft', 'food', 'architecture', 'travel', 'wellbeing', 'other'];
   /* Parcours narratifs de lieux (exemples génériques, adaptés à la famille d'activité) */
   var FAM = {
-    business: { fr: ['Appartement de départ', 'Bureau personnel', 'Espace professionnel', 'Siège de l’entreprise'], en: ['Starter apartment', 'Personal office', 'Professional space', 'Headquarters'] },
-    study:    { fr: ['Chambre d’étude', 'Bibliothèque', 'Université', 'Environnement professionnel'], en: ['Study room', 'Library', 'University', 'Professional world'] },
-    sport:    { fr: ['Entraînement à domicile', 'Salle de sport', 'Centre d’entraînement', 'Arène de compétition'], en: ['Home training', 'Gym', 'Training center', 'Competition arena'] },
-    creative: { fr: ['Studio personnel', 'Atelier créatif', 'Studio professionnel', 'Agence'], en: ['Personal studio', 'Creative workshop', 'Professional studio', 'Agency'] },
-    craft:    { fr: ['Atelier personnel', 'Atelier', 'Atelier professionnel', 'Maison reconnue'], en: ['Personal workshop', 'Workshop', 'Professional workshop', 'Renowned house'] },
-    calm:     { fr: ['Coin calme', 'Espace de pratique', 'Retraite', 'Sérénité'], en: ['Quiet corner', 'Practice space', 'Retreat', 'Serenity'] }
+    business: { fr: ['Home office', 'Bureau professionnel', 'Si\u00E8ge d\u2019entreprise', 'Campus / Quartier d\u2019affaires'], en: ['Home office', 'Professional office', 'Headquarters', 'Campus / Business district'], img: ['fam:business:0', 'fam:business:1', 'fam:business:2', 'fam:business:3'] },
+    study:    { fr: ['Chambre d\u2019\u00E9tude', 'Biblioth\u00E8que', 'Universit\u00E9', 'Environnement professionnel'], en: ['Study room', 'Library', 'University', 'Professional world'], img: ['fam:study:0', 'fam:study:1', 'fam:study:2', 'fam:study:3'] },
+    sport:    { fr: ['Home gym', 'Centre d\u2019entra\u00EEnement', 'Ar\u00E8ne de comp\u00E9tition', 'Centre d\u2019\u00E9lite'], en: ['Home gym', 'Training center', 'Competition arena', 'Elite center'], img: ['fam:sport:0', 'fam:sport:1', 'fam:sport:2', 'fam:sport:3'] },
+    creative: { fr: ['Studio personnel', 'Atelier cr\u00E9atif', 'Studio professionnel', 'Agence'], en: ['Personal studio', 'Creative workshop', 'Professional studio', 'Agency'], img: ['fam:creative:0', 'fam:creative:1', 'fam:creative:2', 'fam:creative:3'] },
+    craft:    { fr: ['Atelier personnel', 'Atelier', 'Atelier de cr\u00E9ation', 'Boutique'], en: ['Personal workshop', 'Workshop', 'Creation studio', 'Shop'], img: ['act:craft', 'env:craft-workshop', 'env:pottery', 'env:boutique'] },
+    food:     { fr: ['Cuisine personnelle', 'Cuisine professionnelle', 'Salle de restaurant', '\u00C9tablissement renomm\u00E9'], en: ['Home kitchen', 'Professional kitchen', 'Dining room', 'Renowned restaurant'], img: ['act:nutrition', 'env:pro-kitchen', 'env:restaurant-hall', 'act:restaurant'] },
+    archi:    { fr: ['Bureau d\u2019\u00E9tude', 'Agence d\u2019architecture', 'Chantier', 'B\u00E2timent signature'], en: ['Design desk', 'Architecture firm', 'Construction site', 'Signature building'], img: ['env:architecture-desk', 'act:architecture', 'env:city-cranes', 'env:villa'] },
+    calm:     { fr: ['Appartement', 'Centre de bien-\u00EAtre', 'Retraite en nature', 'Terrasse panoramique'], en: ['Apartment', 'Wellness center', 'Nature retreat', 'Panoramic terrace'], img: ['tr:appartement', 'tr:bien-etre', 'tr:retraite', 'room:room-terrace'] }
   };
   /* Domaines existants → univers d'Arc (aucun doublon) */
   var ARC_OF = {
@@ -107,6 +109,11 @@
   function img(key) {
     if (!key) return '';
     var p = key.split(':'), R = window.ARC01_ASSETS || {}, C = window.ARC01_ARC_COVERS || {};
+    if (p[0] === 'fam') return ((R.families || {})[p[1]] || [])[+p[2]] || '';
+    if (p[0] === 'act') return (R.activities && R.activities[p[1]]) || '';
+    if (p[0] === 'env') return (R.env && R.env[p[1]]) || '';
+    if (p[0] === 'tr') return (R.transversal && R.transversal[p[1]]) || '';
+    if (p[0] === 'room') return (R.rooms && R.rooms[p[1]]) || '';
     if (p[0] === 'loc') return (R.locations && R.locations[p[1]]) || '';
     if (p[0] === 'arc') return C[p[1]] || '';
     return '';
@@ -216,9 +223,9 @@
     var lv = api.levelInfo(st.progress.xp).level;
     if (!acts.length) return wrap(api, head(api, t.placesTitle, t.placesSub) + emptyCard(api, 'places'));
     var cards = acts.map(function (x) {
-      var c = catOf(x), fam = FAM[c.family] || FAM.craft, src = img(c.img), k = 0;
+      var c = catOf(x), fam = FAM[c.family] || FAM.craft, k = 0;
       for (var i = 0; i < 4; i++) if (stageStatus(lv, api.GC, i).s !== 'lock') k = i;
-      var ss = stageStatus(lv, api.GC, k);
+      var ss = stageStatus(lv, api.GC, k), src = img(fam.img[k]) || img(c.img);
       return '<button class="vx-place ' + ss.s + '" data-gtab="place:' + x.id + '"><span class="vx-place-img' + (src ? '' : ' neutral') + '">' + (src ? '<img src="' + src + '" alt="">' : '') + '</span>' +
         '<span class="vx-place-body"><i>' + esc(actName(x, l)) + '</i><b>' + esc(fam[l][k]) + '</b><span class="vx-pill">' + esc(t.lvl) + ' ' + ss.lo + (ss.hi ? '–' + (ss.hi - 1) : '+') + '</span></span><span class="vx-chev">' + IC.chev + '</span></button>';
     }).join('');
@@ -227,11 +234,14 @@
   function vPlace(api, actId) {
     var st = api.state, l = L(st), t = TX[l], x = A1(st).activities.filter(function (y) { return y.id === actId; })[0];
     if (!x) return vPlaces(api);
-    var c = catOf(x), fam = FAM[c.family] || FAM.craft, src = img(c.img), lv = api.levelInfo(st.progress.xp).level, tt = tiers(api.GC);
+    var c = catOf(x), fam = FAM[c.family] || FAM.craft, lv = api.levelInfo(st.progress.xp).level, tt = tiers(api.GC);
+    var curK = 0; for (var q = 0; q < 4; q++) if (stageStatus(lv, api.GC, q).s !== 'lock') curK = q;
+    var src = img(fam.img[curK]) || img(c.img);
     var stages = [0, 1, 2, 3].map(function (k) {
       var ss = stageStatus(lv, api.GC, k), lab = ss.s === 'done' ? t.st_done : (ss.s === 'cur' ? t.st_cur : t.st_lock);
+      var th = img(fam.img[k]);
       return '<div class="vx-stage ' + ss.s + '"><span class="vx-node">' + (ss.s === 'done' ? IC.check : (ss.s === 'lock' ? IC.lock : IC.star)) + '</span>' +
-        '<div class="vx-stage-body"><b>' + esc(fam[l][k]) + '</b><span>' + esc(ss.s === 'lock' ? t.unlockAt.replace('{n}', ss.lo) : lab) + (ss.s === 'cur' && ss.hi ? ' · ' + ss.pct + '%' : '') + '</span>' + (ss.s === 'cur' ? bar(ss.pct) : '') + '</div></div>';
+        '<div class="vx-stage-body">' + (th ? '<span class="vx-stage-img"><img src="' + th + '" alt="" loading="lazy"></span>' : '') + '<b>' + esc(fam[l][k]) + '</b><span>' + esc(ss.s === 'lock' ? t.unlockAt.replace('{n}', ss.lo) : lab) + (ss.s === 'cur' && ss.hi ? ' · ' + ss.pct + '%' : '') + '</span>' + (ss.s === 'cur' ? bar(ss.pct) : '') + '</div></div>';
     }).join('');
     var nextRank = null; for (var i = 0; i < tt.length; i++) if (tt[i].minLevel > lv) { nextRank = tt[i]; break; }
     var chest = window.ARC01_ASSETS && window.ARC01_ASSETS.rewards.chest;
@@ -248,9 +258,11 @@
     var ch = tt.map(function (tier, k) {
       var ss = stageStatus(lv, api.GC, k), last = k === tt.length - 1;
       if (last) ss = lv >= tier.minLevel ? { s: 'cur', pct: 100, lo: tier.minLevel } : { s: 'lock', pct: 0, lo: tier.minLevel };
-      var name = t.chNames[k] || tier.id;
+      var name = t.chNames[k] || tier.id, gg = st.character && st.character.appearance;
+      var ph = (gg && window.ARC01Art) ? window.ARC01Art.get({ gender: gg, path: (st.character && st.character.path) || 'hunter', context: 'figure', rank: tier.id }) : null;
+      var phImg = ph && ph.src && !ph.legacy ? '<span class="vx-ch-img"><img src="' + ph.src + '" alt="" loading="lazy"></span>' : '';
       return '<div class="vx-chapter ' + ss.s + '"><span class="vx-node">' + (ss.s === 'done' ? IC.check : (ss.s === 'lock' ? IC.lock : IC.star)) + '</span>' +
-        '<div class="vx-ch-body"><span class="vx-kick">' + esc(t.chapter.replace('{n}', k + 1)) + ' · ' + esc(api.rankLabel(tier.id)) + '</span><b>' + esc(name) + '</b>' +
+        '<div class="vx-ch-body">' + phImg + '<span class="vx-kick">' + esc(t.chapter.replace('{n}', k + 1)) + ' · ' + esc(api.rankLabel(tier.id)) + '</span><b>' + esc(name) + '</b>' +
         '<span class="vx-ch-meta">' + (ss.s === 'done' ? '✓ 100%' : (ss.s === 'cur' ? ss.pct + '%' : esc(t.unlockAt.replace('{n}', tier.minLevel)))) + '</span>' + (ss.s === 'cur' && !last ? bar(ss.pct) : '') + '</div></div>';
     }).join('');
     var occs = api.todayOccurrences(), actsQ = api.calEvents().filter(function (e) { return e.arc01Activity && e.completionStatus !== 'completed' && e.date >= todayISO(); });

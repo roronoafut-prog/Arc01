@@ -22,14 +22,14 @@ async def main():
         res['saved_avatar'] = st.get('arc01', {}).get('avatar') == 'urban'
         res['xp_untouched'] = st['progress']['xp'] == SAVED['progress']['xp']
         await pg.click('[data-gtab="today"]'); await pg.wait_for_timeout(400)
-        await pg.wait_for_selector('.v4-ava img', timeout=8000); res['today_shows_avatar'] = await pg.evaluate("document.querySelector('.v4-ava img').src===window.ARC01_AVATARS.items.urban.face")
+        await pg.wait_for_selector('.v4-ava img', state='attached', timeout=8000); res['today_shows_avatar'] = await pg.evaluate("document.querySelector('.v4-ava img').getAttribute('src')===window.ARC01_AVATARS.items.urban.face")
         await pg.screenshot(path=f'{OUT}/today_urban.png')
         await pg.reload(); await pg.wait_for_timeout(600)
-        await pg.wait_for_selector('.v4-ava img', timeout=8000); res['persists_after_reload'] = await pg.evaluate("document.querySelector('.v4-ava img').src===window.ARC01_AVATARS.items.urban.face")
+        await pg.wait_for_selector('.v4-ava img', state='attached', timeout=8000); res['persists_after_reload'] = await pg.evaluate("document.querySelector('.v4-ava img').getAttribute('src')===window.ARC01_AVATARS.items.urban.face")
         await pg.click('[data-gtab="settings"]'); await pg.wait_for_timeout(300)
         await pg.click('[data-arc01-avatar=""]'); await pg.wait_for_timeout(300)
         await pg.click('[data-gtab="today"]'); await pg.wait_for_timeout(300)
-        res['back_to_path_character'] = await pg.evaluate("document.querySelector('.v4-ava img').src!==window.ARC01_AVATARS.items.urban.face")
+        res['back_to_path_character'] = await pg.evaluate("document.querySelector('.v4-ava img').getAttribute('src')!==window.ARC01_AVATARS.items.urban.face")
         await pg.click('.v4-mission'); await pg.wait_for_timeout(300)
         res['checkin_overlay_opens'] = await pg.locator('.ci-panel').count() == 1
         res['js_errors'] = errs
