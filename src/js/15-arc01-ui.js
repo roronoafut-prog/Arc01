@@ -66,17 +66,17 @@
       level: 'Level', totalxp: 'Total XP', quests: 'Quests', progress: 'Progress', journal: 'Journal', profile: 'Profile', settings: 'Settings',
       missions: "Today’s Missions", seeall: 'See all', confirm: 'To confirm', more: 'Show {n} more', reward: 'Next Reward',
       reach: 'Reach Lv.{n} to unlock:', maxrank: 'Highest rank reached', yourstats: 'Your Stats', viewmore: 'View more',
-      streak: 'Day streak', week: 'This week', missed: 'Missed', anytime: 'Anytime', lv: 'Lv.' },
+      streak: 'Day streak', week: 'This week', missed: 'Missed', anytime: 'Anytime', lv: 'Lv.', arcs: 'Arcs', places: 'Places', journey: 'Journey', myActs: 'My activities', manage: 'Manage', actEmptyT: 'Add your first activity', actEmptyS: 'Your Arcs, places and quests adapt to what you really do.', actStart: 'Set up' },
     fr: { morning: 'Bonjour', afternoon: 'Bon après-midi', evening: 'Bonsoir', sub: 'Continue. Ton prochain arc t’attend.',
       level: 'Niveau', totalxp: 'XP total', quests: 'Quêtes', progress: 'Progression', journal: 'Journal', profile: 'Profil', settings: 'Paramètres',
       missions: 'Missions du jour', seeall: 'Voir tout', confirm: 'À confirmer', more: 'Voir les {n} autres', reward: 'Prochaine récompense',
       reach: 'Atteins le Niv.{n} pour débloquer :', maxrank: 'Rang maximal atteint', yourstats: 'Tes stats', viewmore: 'Voir plus',
-      streak: 'Jours de suite', week: 'Cette semaine', missed: 'Manquée', anytime: 'À tout moment', lv: 'Niv.' },
+      streak: 'Jours de suite', week: 'Cette semaine', missed: 'Manquée', anytime: 'À tout moment', lv: 'Niv.', arcs: 'Arcs', places: 'Lieux', journey: 'Parcours', myActs: 'Mes activités', manage: 'Gérer', actEmptyT: 'Ajoute ta première activité', actEmptyS: 'Tes Arcs, tes lieux et tes quêtes s’adaptent à ce que tu fais vraiment.', actStart: 'Configurer' },
     nl: { morning: 'Goedemorgen', afternoon: 'Goedemiddag', evening: 'Goedenavond', sub: 'Ga door. Je volgende arc wacht.',
       level: 'Niveau', totalxp: 'Totale XP', quests: 'Quests', progress: 'Voortgang', journal: 'Dagboek', profile: 'Profiel', settings: 'Instellingen',
       missions: 'Missies van vandaag', seeall: 'Alles', confirm: 'Te bevestigen', more: 'Nog {n} tonen', reward: 'Volgende beloning',
       reach: 'Bereik Lv.{n} om te ontgrendelen:', maxrank: 'Hoogste rang bereikt', yourstats: 'Jouw stats', viewmore: 'Meer',
-      streak: 'Dagen op rij', week: 'Deze week', missed: 'Gemist', anytime: 'Altijd', lv: 'Lv.' }
+      streak: 'Dagen op rij', week: 'Deze week', missed: 'Gemist', anytime: 'Altijd', lv: 'Lv.', arcs: 'Arcs', places: 'Plaatsen', journey: 'Reis', myActs: 'Mijn activiteiten', manage: 'Beheren', actEmptyT: 'Voeg je eerste activiteit toe', actEmptyS: 'Je Arcs, plaatsen en quests passen zich aan wat je echt doet.', actStart: 'Instellen' }
   };
   var S = function (d, fill) { return '<svg viewBox="0 0 24 24" ' + (fill ? 'fill="currentColor"' : 'fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"') + '>' + d + '</svg>'; };
   var IC = {
@@ -97,6 +97,9 @@
     spiritual: S('<path d="M12 20c-4-2-7-5-7-9 2 0 4.5 1 7 3.5C14.5 12 17 11 19 11c0 4-3 7-7 9zM12 14.5V5"/><path d="M9 7.5C10 6 11 4.5 12 4c1 .5 2 2 3 3.5"/>'),
     prayer: S('<path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5z"/>'),
     target: S('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>'),
+    arcs: S('<path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5"/>'),
+    places: S('<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>'),
+    journey: S('<circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h5a3.5 3.5 0 0 0 0-7h-2a3.5 3.5 0 0 1 0-7h5"/>'),
     up: S('<path d="M6 14l6-6 6 6M6 19l6-6 6 6"/>'), gem: S('<path d="M12 2.5l7.5 9.5-7.5 9.5L4.5 12z"/>', true),
     flame: S('<path d="M12.6 2.5c.6 3.2 4.9 5.6 4.9 10.6A5.6 5.6 0 0 1 12 18.8a5.6 5.6 0 0 1-5.5-5.7c0-2.3 1.2-4 2.5-5.1.2 1.8 1 3 2.2 3.5-.4-3.2.3-6.3 1.4-9z"/>', true),
     week: S('<circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.8 2.7L16.2 9.5"/>')
@@ -175,7 +178,18 @@
       '<div class="v4-pl-rank">' + e(a.rankLabel(a.rankOf())) + ' ' + a.crystals(st.progress.arcIntegrity) + '</div></div>' +
       '<div class="v4-pl-total"><b>' + IC.spark + li.total + '</b><span>' + e(t.totalxp) + '</span></div></section>';
     var sc = function (tab, ic, lbl) { return '<button class="v4-tile" data-gtab="' + tab + '">' + IC[ic] + '<span>' + e(lbl) + '</span></button>'; };
-    var tiles = '<nav class="v4-tiles fadein d1">' + sc('calendar', 'quests', t.quests) + sc('progress', 'progress', t.progress) + sc('journal', 'journal', t.journal) + sc('settings', 'profile', t.profile) + '</nav>';
+    var tiles = '<nav class="v4-tiles five fadein d1">' + sc('calendar', 'quests', t.quests) + sc('arcs', 'arcs', t.arcs) + sc('places', 'places', t.places) + sc('journey', 'journey', t.journey) + sc('profile', 'profile', t.profile) + '</nav>';
+    var V = window.ARC01Views, acts = ((st.arc01 && st.arc01.activities) || []).filter(function (x) { return x.status !== 'archived'; });
+    var actSec;
+    if (!acts.length) {
+      actSec = '<section class="v4-card vx-empty fadein d2"><h2 class="v4-h sm">' + e(t.actEmptyT) + '</h2><p>' + e(t.actEmptyS) + '</p><button class="btn" data-gtab="activities">' + e(t.actStart) + '</button></section>';
+    } else {
+      actSec = '<section class="v4-sec fadein d2"><div class="v4-sech"><h2 class="v4-h">' + e(t.myActs) + '</h2><button class="v4-link" data-gtab="activities">' + e(t.manage) + IC.arrow + '</button></div><div class="vx-hscroll">' +
+        acts.map(function (x) {
+          var c = V ? (V.CATS[x.category] || V.CATS.other) : null, src = c && V ? V.img(c.img) : '', nm = x.custom ? x.name : (c ? c[l === 'fr' ? 'fr' : 'en'] : x.category);
+          return '<button class="vx-mini-card" data-gtab="place:' + e(x.id) + '"><span class="vx-mc-img' + (src ? '' : ' neutral') + '">' + (src ? '<img src="' + src + '" alt="">' : '') + '</span><b>' + e(nm) + '</b></button>';
+        }).join('') + '</div></section>';
+    }
     var xpPer = GC.xpPerAction || 25;
     var row = function (o) {
       var kind = a.occState(o), id = a.occId(o.scheduleId, o.date), rec = a.checkinRec(id), ar = a.occArea(o);
@@ -222,7 +236,7 @@
     var stats = '<section class="v4-sec fadein d3">' + head(t.yourstats, '<button class="v4-link" data-gtab="progress">' + e(t.viewmore) + IC.arrow + '</button>') + '<div class="v4-stats">' +
       stat('up', String(li.level), t.level) + stat('gem', String(li.total), 'XP') + stat('flame', String(streakDays(st, today)), t.streak) + stat('week', wk, t.week) + '</div></section>';
     return '<div class="gamewrap"><div class="gamescreen dashboard arc01-v4">' + hero + player + tiles +
-      '<div class="v4-grid"><div class="v4-col">' + confirm + missions + reward + '</div><div class="v4-col">' + arc + stats + guide + '</div></div></div>' +
+      actSec + '<div class="v4-grid"><div class="v4-col">' + confirm + missions + reward + '</div><div class="v4-col">' + arc + stats + guide + '</div></div></div>' +
       a.bottomNav() + a.checkinOverlay() + '</div>';
   }
   window.ARC01UI = { ARCS: ARCS, avatarImg: avatarImg, activeCard: activeCard, picker: picker, dashboard: dashboard, streakDays: streakDays, genderArt: genderArt, landingArt: landingArt, LAND: LAND, personalization: personalization };

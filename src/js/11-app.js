@@ -3037,6 +3037,11 @@ if (tab === 'calendar') return screenGameCalendar();
 if (tab === 'journal') return screenJournal();
 if (tab === 'progress') return screenProgress();
 if (tab === 'settings') return screenSettings();
+if (window.ARC01Views && window.ARC01Views.can(tab)) return window.ARC01Views.render(tab, {   // ARC01 : écrans Arcs, Lieux, Parcours, Archétypes, Profil, Activités
+state: state, T: T, esc: esc, GC: GC, levelInfo: levelInfo, getRankForLevel: getRankForLevel, rankLabel: rankLabel, rankOf: rankOf, rankTierIndex: rankTierIndex,
+statPoints: statPoints, statLevelOf: statLevelOf, statProgress: statProgress, activeStats: activeStats, todayOccurrences: todayOccurrences, occState: occState,
+occId: occId, occName: occName, occArea: occArea, goalDisplayName: goalDisplayName, saveCalEvent: saveCalEvent, growthXpFor: growthXpFor, calEvents: calEvents,
+arcDayInfo: arcDayInfo, crystals: crystals, bottomNav: bottomNav, totalCompleted: totalCompleted });
 return screenDashboard();
 }
 function screenPlaceholder(step) {
