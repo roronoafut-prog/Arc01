@@ -12,6 +12,7 @@ def inline(m):
 if prod:
     tpl = re.sub(r'<script><!--@inline:src/js/00-demo-seed\.js--></script>\s*', '', tpl)
 html = re.sub(r'<!--@inline:([\w./-]+)-->', inline, tpl)
+html = re.sub(r'@data:([\w./-]+)', lambda m: open(os.path.join(ROOT, m.group(1)), encoding='utf-8').read().strip(), html)
 os.makedirs(os.path.dirname(out), exist_ok=True)
 open(out, 'w', encoding='utf-8').write(html)
 print(out, len(html.encode()), 'bytes', hashlib.sha256(html.encode()).hexdigest()[:16])

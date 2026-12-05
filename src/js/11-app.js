@@ -1341,6 +1341,8 @@ h += '<span class="' + cls + '" aria-hidden="true">' + (intact ? '◆' : '◇') 
 return '<span class="crystals" role="img" aria-label="' + esc(T('integrity_title') + ' ' + n + '/' + max) + '">' + h + '</span>';
 }
 function heroCharImg() {
+var arcAv = window.ARC01UI ? window.ARC01UI.avatarImg(state) : '';   // ARC01 : avatar choisi en supplément
+if (arcAv) return arcAv;
 var path = (state.character && state.character.path) || 'hunter';
 return charFigure(path);
 }
@@ -1728,6 +1730,13 @@ return '<button class="gn-item' + (tab === it[0] ? ' on' : '') + '" data-gtab="'
 }).join('') + '</nav>';
 }
 function screenDashboard() {
+if (window.ARC01UI && window.ARC01UI.dashboard) {   // ARC01 : nouveau Today (même données, mêmes actions)
+return window.ARC01UI.dashboard({ state: state, T: T, esc: esc, GC: GC, arcDayInfo: arcDayInfo, levelInfo: levelInfo, rankOf: rankOf, rankLabel: rankLabel,
+getRankForLevel: getRankForLevel, nextRankTier: nextRankTier, todayOccurrences: todayOccurrences, awaitingScan: awaitingScan, occState: occState, occId: occId,
+occName: occName, occNeedsTime: occNeedsTime, occArea: occArea, checkinRec: checkinRec, weekScan: weekScan, activeStats: activeStats, statPoints: statPoints,
+statLevelOf: statLevelOf, prayerProgressToday: prayerProgressToday, guideHead: guideHead, heroCharImg: heroCharImg, crystals: crystals,
+bottomNav: bottomNav, checkinOverlay: checkinOverlay });
+}
 var gid = (state.guide && state.guide.id) || 'wise', gm = window.GUIDES[gid];
 var di = arcDayInfo();
 var li = levelInfo(state.progress.xp);
@@ -2880,6 +2889,7 @@ var guideRow = '<div class="set-guide"><span class="set-gface"><img src="' + win
 '<span class="set-gbond">' + esc(T('bond_short')) + ' ' + bond + ' / ' + bmax + '</span></span></div>';
 var profile = '<section class="set-block"><h2 class="set-h">' + esc(T('set_sec_profile')) + ' <span class="set-ro">' + esc(T('set_readonly')) + '</span></h2>' +
 '<div class="arc-sum">' + setRow(T('set_character'), T(pm.nameKey)) + setRow(T('set_path'), T(pm.identKey)) + setRow(T('set_rank'), rankLabel(rank)) + '</div>' +
+(window.ARC01UI ? window.ARC01UI.picker(state, window.characterAsset(path, (state.character && state.character.appearance) || 'female', 'E')) : '') +
 '<div class="set-subh">' + esc(T('set_guide')) + '</div>' + guideRow + '</section>';
 var arc = '<section class="set-block"><h2 class="set-h">' + esc(T('set_sec_arc')) + ' <span class="set-ro">' + esc(T('set_readonly')) + '</span></h2><div class="arc-sum">' +
 setRow(T('set_arc_start'), WinterArc.formatDate(arcStartISO(), state.lang)) +
@@ -3580,5 +3590,6 @@ vis = !document.hidden; if (vis) { cancelAnimationFrame(raf); loop(); }
 window.addEventListener('resize', resize);
 resize(); loop();
 })();
+window.ARC01App = { getState: function () { return state; }, persist: persist, render: render };   // ARC01 : accès contrôlé pour les modules
 render();
 })();
