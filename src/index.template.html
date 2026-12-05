@@ -3,11 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
-<title>Winter Arc</title>
+<title>ARC01 — Build Your Next Arc.</title>
+<meta name="description" content="ARC01 — Transform your life into an RPG.">
+<meta name="theme-color" content="#060A12">
+<meta name="apple-mobile-web-app-title" content="ARC01">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 64 64&quot;%3E%3Crect width=&quot;64&quot; height=&quot;64&quot; rx=&quot;14&quot; fill=&quot;%23060A12&quot;/%3E%3Crect x=&quot;1.5&quot; y=&quot;1.5&quot; width=&quot;61&quot; height=&quot;61&quot; rx=&quot;12.5&quot; fill=&quot;none&quot; stroke=&quot;%23182840&quot; stroke-width=&quot;3&quot;/%3E%3Cg fill=&quot;none&quot; stroke=&quot;%23F0F2F7&quot; stroke-width=&quot;3.2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;%3E%3Cpath d=&quot;M11 44 L19 20 L27 44 M14.2 35 H23.8&quot;/%3E%3Cellipse cx=&quot;38&quot; cy=&quot;32&quot; rx=&quot;5.6&quot; ry=&quot;12&quot;/%3E%3Cpath d=&quot;M50 24 L54 20 V44&quot;/%3E%3C/g%3E%3Cpath d=&quot;M14 51 H50&quot; stroke=&quot;%237896C7&quot; stroke-width=&quot;2.4&quot; stroke-linecap=&quot;round&quot;/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style><!--@inline:src/styles/base.css--></style>
+<style id="arc01-ds"><!--@inline:src/styles/arc01-ds.css--></style>
 </head>
 <body>
 <script><!--@inline:src/js/00-demo-seed.js--></script>
@@ -21,8 +26,7 @@
 <div class="shell">
   <header class="appbar">
     <div class="brand">
-      <svg class="star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l1.6 8.2L22 6l-6.4 6L22 18l-8.4-2.2L12 24l-1.6-8.2L2 18l6.4-6L2 6l8.4 2.2z"/></svg>
-      <span class="word">WINTER ARC</span>
+      <span class="word" aria-label="ARC01">ARC01</span>
     </div>
     <div class="corner" id="corner"></div>
   </header>
@@ -38,6 +42,7 @@
 
 <!-- Scripts modulaires (ordre : i18n -> store -> app). Aucun asset lourd au démarrage. -->
 <script><!--@inline:src/js/01-i18n.js--></script>
+<script><!--@inline:src/js/01b-arc01-brand.js--></script>
 <script><!--@inline:src/js/02-faith.js--></script>
 <script><!--@inline:src/js/03-arc-dates.js--></script>
 <script><!--@inline:src/js/04-characters.js--></script>
@@ -50,5 +55,6 @@
 <script><!--@inline:src/js/11-app.js--></script>
 <script><!--@inline:src/js/12-assets-characters.js--></script>
 <script><!--@inline:src/js/13-assets-guides.js--></script>
+<script><!--@inline:src/js/14-arc01-backup.js--></script>
 </body>
 </html>

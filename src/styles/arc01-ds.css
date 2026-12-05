@@ -1,0 +1,125 @@
+/* ==========================================================================
+   ARC01 — Design system (Phase 1)
+   Palette officielle · Cormorant Garamond (titres, marque) + Inter (UI, données)
+   Couche chargée après base.css : elle redéfinit les tokens et les composants
+   partagés. Aucune logique ici.
+   ========================================================================== */
+:root{
+  /* Palette officielle */
+  --a-deep:#060A12;      /* fond principal */
+  --a-night:#0C1525;     /* cartes, surfaces secondaires */
+  --a-graphite:#182840;  /* surfaces surélevées, bordures */
+  --a-steel:#7896C7;     /* accent principal */
+  --a-silver:#B8C6DB;    /* informations secondaires */
+  --a-white:#F0F2F7;     /* textes principaux */
+  /* Sémantique */
+  --a-success:#5FAE8C; --a-danger:#D0656D; --a-gold:#C8A862;
+  /* Échelles */
+  --a-r-sm:10px; --a-r-md:14px; --a-r-lg:18px; --a-r-xl:22px;
+  --a-sp-1:4px; --a-sp-2:8px; --a-sp-3:12px; --a-sp-4:16px; --a-sp-5:20px; --a-sp-6:28px;
+  --a-shadow:0 1px 0 rgba(240,242,247,.03) inset,0 10px 28px -20px rgba(0,0,0,.9);
+  --a-serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --a-sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  /* Tokens historiques réalignés sur la palette */
+  --bg:var(--a-deep);--ink:var(--a-deep);--navy:var(--a-night);--charcoal:#121D33;--slate:var(--a-graphite);
+  --steel:#2A3D5E;--bluegray:#5D6F8F;--frost:var(--a-steel);--frost-bright:#A3B7DA;--silver:var(--a-silver);
+  --icy:var(--a-white);--text:#DCE2EC;--muted:#8E9BB3;--faint:#5D6982;
+  --line:rgba(120,150,199,.14);--line-2:rgba(120,150,199,.26);--panel:rgba(12,21,37,.86);
+  --grad:linear-gradient(90deg,var(--a-steel),var(--a-steel));--glow-soft:none;
+}
+html,body{background:var(--a-deep);color:var(--text)}
+body{font-family:var(--a-sans)}
+
+/* ---------- Atmosphère : noir profond, une seule lueur discrète ---------- */
+#art{background:radial-gradient(120% 55% at 50% -12%,rgba(24,40,64,.55),transparent 62%),var(--a-deep)!important;filter:none!important;transform:none!important;animation:none!important}
+#overlay,#vignette{background:none!important}
+#snow{display:none!important}
+
+/* ---------- Marque ---------- */
+.brand{gap:0}
+.brand .word{font-family:var(--a-serif);font-weight:600;font-size:17px;letter-spacing:.5em;padding-left:.5em;color:var(--a-white);text-shadow:none}
+.creator,.go-brand,.set-about-name,.dh-brand{font-family:var(--a-serif);letter-spacing:.42em}
+
+/* ---------- Typographie ---------- */
+.title{font-family:var(--a-serif);font-weight:500;text-transform:none;letter-spacing:0;font-size:clamp(30px,8.6vw,42px);line-height:1.08;color:var(--a-white);text-shadow:none;text-wrap:balance}
+.kicker{font-family:var(--a-sans);font-weight:600;font-size:11px;letter-spacing:.14em;color:var(--a-silver);text-shadow:none}
+.subtitle,.lede{color:var(--a-silver);text-shadow:none}
+.divider{background:var(--a-graphite);opacity:1;box-shadow:none}
+.sec-h{font-family:var(--a-sans);font-weight:600;font-size:18px;letter-spacing:0;text-transform:none;color:var(--a-white);margin:0 0 12px}
+.sec-h.warn{color:var(--a-white)}
+h1,h2,h3{text-shadow:none}
+
+/* ---------- Boutons ---------- */
+.btn{font-family:var(--a-sans);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:none;border-radius:var(--a-r-md);
+  background:var(--a-steel);color:var(--a-deep);border:1px solid var(--a-steel);box-shadow:none;text-shadow:none;min-height:48px}
+.btn:hover{background:#87A3D1;border-color:#87A3D1}
+.btn .arrow{color:inherit}
+.btn.ghost{background:transparent;color:var(--a-silver);border:1px solid var(--a-graphite)}
+.btn.ghost:hover{border-color:var(--a-steel);color:var(--a-white);background:rgba(120,150,199,.06)}
+.btn:disabled,.btn[aria-disabled="true"]{opacity:.45}
+.btn:focus-visible,button:focus-visible,[role="switch"]:focus-visible{outline:2px solid var(--a-steel);outline-offset:3px}
+
+/* ---------- Cartes ---------- */
+.disc,.dash-hero,.dash-sec,.prog-hero,.arc-sum,.cal-occ,.langpill,.choice,.tile{
+  background:rgba(12,21,37,.88);border:1px solid var(--a-graphite);box-shadow:var(--a-shadow);text-shadow:none}
+.disc,.dash-hero,.dash-sec,.prog-hero{border-radius:var(--a-r-lg)}
+.dash-hero,.prog-hero{border-color:rgba(120,150,199,.34)}
+.prog-hero,.prog-hero.rank-E,.prog-hero.rank-D,.prog-hero.rank-C,.prog-hero.rank-B{background:rgba(12,21,37,.9);box-shadow:var(--a-shadow)}
+.choice.on,.langpill.on{border-color:var(--a-steel);background:rgba(24,40,64,.7);box-shadow:none;animation:none}
+
+/* ---------- Accueil (Today) ---------- */
+.gamescreen.dashboard{display:flex;flex-direction:column;gap:14px}
+.dash-hero{padding:16px;gap:16px;align-items:center}
+.dh-figure{width:84px!important;max-width:84px;height:84px;max-height:84px;border-radius:16px;overflow:hidden;align-self:center;
+  border:1px solid var(--a-graphite);background:var(--a-night);box-shadow:none}
+.dh-figure .charimg{width:100%!important;height:100%!important;max-width:none;object-fit:cover;object-position:44% 14%;transform:scale(2.4);transform-origin:39% -4%;filter:none}
+.dh-brand{display:none}
+.dh-rank{font-family:var(--a-sans);font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--a-silver);order:-1}
+.dh-day{color:var(--a-silver);font-size:12.5px}
+.dh-xptop{color:var(--a-silver)}
+.dash-sec{padding:16px}
+
+/* Barres de progression */
+.xpbar,.week-bar,.pstat-bar{background:var(--a-graphite);border-radius:99px;box-shadow:none}
+.xpbar span,.week-bar span,.pstat-bar span{background:var(--a-steel);box-shadow:none;border-radius:99px}
+
+/* Lignes de quête */
+.tact,.stat-row{background:var(--a-night);border:1px solid var(--a-graphite);border-radius:var(--a-r-md);box-shadow:none}
+.tact-time{font-family:var(--a-sans);font-weight:600;color:var(--a-white)}
+.tact-name{color:var(--a-white)}
+.tact.done .tact-name{text-decoration:line-through;color:var(--muted)}
+.cal-occ{border-left:3px solid var(--accent);border-radius:var(--a-r-md)}
+
+/* Puces / états */
+.chip,.st-chip,.statebadge,[class*="chip"]{text-shadow:none}
+
+/* ---------- Navigation inférieure ---------- */
+.gamenav{background:rgba(6,10,18,.96);border-top:1px solid var(--a-graphite);box-shadow:none;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.gn-item{color:#6F87B4;font-family:var(--a-sans)}
+.gn-lbl{text-transform:none;letter-spacing:0;font-size:11px;font-weight:500}
+.gn-item.on{color:var(--a-white)}
+.gn-item .gn-ico svg,.gn-item.on .gn-ico svg{filter:none}
+
+/* ---------- Landing ARC01 ---------- */
+.hero .arc01-logo{width:auto;line-height:1;margin:0 auto}
+.arc01-word{display:inline-block;font-family:var(--a-serif);font-weight:600;font-size:clamp(54px,16vw,92px);letter-spacing:.3em;padding-left:.3em;color:var(--a-white)}
+.arc01-slogan{font-family:var(--a-sans);font-weight:500;font-size:15px;letter-spacing:.02em;color:var(--a-silver);margin:14px 0 0}
+.hero .taglinecycle{min-height:3.6em;margin-top:22px}
+.hero .heroline{font-family:var(--a-serif);font-style:italic;text-transform:none;letter-spacing:.01em;font-size:clamp(19px,5.4vw,24px);color:var(--a-silver);text-shadow:none;line-height:1.35}
+.hero .vline{background:var(--a-graphite)}
+.hero .quote{color:var(--muted);text-shadow:none}
+.creator{color:var(--faint)}
+.footmotto{color:var(--faint)}
+
+/* ---------- Paramètres : sauvegarde ---------- */
+.arc01-backup p{color:var(--a-silver);font-size:13.5px;line-height:1.55;margin:0 0 12px}
+.arc01-backup .btnrow{display:flex;gap:10px;flex-wrap:wrap}
+.arc01-backup .btn{flex:1 1 140px;min-width:0}
+.arc01-backup .arc01-msg{margin:12px 0 0;font-size:13px}
+.arc01-backup .arc01-msg.ok{color:var(--a-success)}
+.arc01-backup .arc01-msg.err{color:var(--a-danger)}
+
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.arc01-backup .btn{letter-spacing:.01em;font-size:14px;padding:12px 14px;line-height:1.25}
+.set-h,.set-subh{font-family:var(--a-sans);font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--a-silver)}
+.set-h .set-ro{font-family:var(--a-sans);color:var(--faint)}

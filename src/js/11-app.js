@@ -206,7 +206,8 @@ taglines.map(function (x, i) {
 return '<span class="heroline tl' + (i === 0 ? ' on' : '') + '"' + (i ? ' aria-hidden="true"' : '') + '>' + x + '</span>';
 }).join('') + '</div>';
 return '<div class="hero">' +
-'<h1 class="big fadein d1" aria-label="Winter Arc">' + iceTitleSVG() + '</h1>' +
+'<h1 class="big arc01-logo fadein d1" aria-label="ARC01"><span class="arc01-word">ARC01</span></h1>' +
+'<p class="arc01-slogan fadein d1">' + esc(window.ARC01 ? window.ARC01.slogan : '') + '</p>' +
 cycle +
 '<div class="fadein d3" style="max-width:330px;margin:30px auto 0">' +
 '<button class="btn" data-action="begin">' + esc(t('land_begin', 'en')) + ' <span class="arrow">\u2192</span></button>' +
@@ -1737,7 +1738,7 @@ var bondMax = (window.GAME_CONFIG && window.GAME_CONFIG.bondMax) || 100;
 var hero = '<div class="dash-hero">' +
 '<div class="dh-figure">' + heroCharImg() + '</div>' +
 '<div class="dh-meta">' +
-'<div class="dh-brand">WINTER ARC</div>' +
+'<div class="dh-brand">ARC01</div>' +
 '<div class="dh-day">' + esc(T('dash_day').replace('{d}', di.day).replace('{n}', di.total)) + ' · <span class="dh-left">' + esc(T('dash_left').replace('{n}', di.left)) + '</span></div>' +
 '<div class="dh-rank">' + esc(rankLabel(rankOf())) + '</div>' +
 '<div class="dh-xp"><div class="dh-xptop"><span>' + esc(T('level_word')) + ' ' + lv + '</span><span>' + inLevel + ' / ' + need + ' ' + esc(T('xp_word')) + '</span></div>' +
@@ -2897,13 +2898,19 @@ var markets = '<section class="set-block"><h2 class="set-h">' + esc(T('set_sec_m
 '<div class="set-seg">' + mkStates.map(function (s) { return '<button class="set-segb' + (cur === s[0] ? ' on' : '') + '" data-mkprofile="' + s[0] + '">' + esc(T(s[1])) + '</button>'; }).join('') + '</div>' +
 '<p class="ss-desc" style="text-align:left">' + esc(T('set_markets_d')) + '</p></section>';
 var about = '<section class="set-block"><h2 class="set-h">' + esc(T('set_sec_about')) + '</h2>' +
-'<div class="set-about"><div class="set-about-name">WINTER ARC</div><div class="set-about-beta">' + esc(T('set_about_beta')) + '</div></div></section>';
+'<div class="set-about"><div class="set-about-name">ARC01</div><div class="set-about-beta">' + esc(T('set_about_beta')) + '</div></div></section>';
+var backup = '<section class="set-block arc01-backup"><h2 class="set-h">' + esc(T('bk_title')) + '</h2>' +
+'<p>' + esc(T('bk_desc')) + '</p><div class="btnrow">' +
+'<button class="btn" data-arc01-export="1">' + esc(T('bk_export')) + '</button>' +
+'<button class="btn ghost" data-arc01-import="1">' + esc(T('bk_import')) + '</button></div>' +
+'<input type="file" id="arc01-bk-file" accept="application/json,.json" hidden>' +
+'<p class="arc01-msg" id="arc01-bk-msg" role="status" aria-live="polite"></p></section>';
 var danger = '<section class="set-block danger"><h2 class="set-h">' + esc(T('set_sec_danger')) + '</h2>' +
 '<button class="btn ghost set-danger-btn" disabled aria-disabled="true">' + esc(T('set_new_arc')) + ' <span class="set-soon">' + esc(T('set_coming_soon')) + '</span></button></section>';
 var body = '<div class="gamescreen settings">' +
 '<div class="center fadein"><div class="kicker">' + esc(T('nav_settings')) + '</div>' +
 '<h1 class="title" style="font-size:clamp(22px,6.5vw,30px)">' + esc(T('nav_settings')) + '</h1><div class="divider"></div></div>' +
-profile + arc + prefs + markets + about + danger + '</div>';
+profile + arc + prefs + backup + markets + about + danger + '</div>';
 return '<div class="gamewrap">' + body + bottomNav() + '</div>';
 }
 function renderPending() {
@@ -2997,7 +3004,7 @@ return '<div class="gamewrap"><div class="gamescreen gameover"><div class="cente
 }
 return '<div class="gamewrap"><div class="gamescreen gameover cine">' +
 '<div class="center fadein">' +
-'<div class="go-brand">WINTER ARC</div>' +
+'<div class="go-brand">ARC01</div>' +
 '<h1 class="title go-title">' + esc(T('go_title')) + '</h1>' +
 '<div class="go-cryst">' + crystals(0) + '</div>' +
 '<div class="go-ended">' + esc(T('go_ended')) + '</div>' +
@@ -3090,7 +3097,7 @@ var lang = neutral ? 'en' : (state.lang || 'en');
 document.getElementById('corner').textContent = t('corner', lang);
 document.getElementById('motto-l').textContent = t('motto_l', lang);
 document.getElementById('motto-r').textContent = t('motto_r', lang);
-if (step.hero) { cr.hidden = false; cr.textContent = '\u00A9 ' + new Date().getFullYear() + ' WINTER ARC \u00B7 CREATED BY FENNEKFINANCE'; }
+if (step.hero) { cr.hidden = false; cr.textContent = '\u00A9 ' + new Date().getFullYear() + ' ARC01 \u00B7 CREATED BY FENNEKFINANCE'; }
 else cr.hidden = true;
 if (st) st.innerHTML = step.hero ? '' : renderStepper(step.chapter);
 document.getElementById('screen').innerHTML = renderScreen(step);
@@ -3542,6 +3549,7 @@ else if (el.id && el.id.indexOf('mk-') === 0) { syncMkForm(); syncMkLearn(); }
 });
 (function snow() {
 var c = document.getElementById('snow'); if (!c) return;
+if (window.ARC01 && window.ARC01.snow === false) return;   // ARC01 : neige réservée à l'événement Winter Arc
 if (reducedMotion()) return;
 var ctx = c.getContext('2d'); if (!ctx) return;
 var w, h, flakes, dpr, raf, vis = true;
