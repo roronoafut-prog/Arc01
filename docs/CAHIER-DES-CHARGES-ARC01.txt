@@ -1,0 +1,2486 @@
+MASTER PROMPT — REFONTE INTÉGRALE DE WINTER ARC EN ARC01
+
+01 — CONTEXTE ET MISSION
+
+Tu disposes déjà du projet Winter Arc, de son code source, de son architecture, de ses fonctionnalités, de ses outils et du contexte de nos précédentes sessions de développement.
+
+Je souhaite désormais transformer ce projet en une application beaucoup plus ambitieuse, premium, moderne et universelle, appelée :
+
+ARC01
+
+Slogan officiel :
+
+Build Your Next Arc.
+
+Concept principal :
+
+Transform your life into an RPG.
+
+Tu dois agir comme une équipe professionnelle composée de :
+
+* Senior Full Stack Developer.
+* Software Architect.
+* Product Designer.
+* UX/UI Designer.
+* Game Designer.
+* Mobile Application Developer.
+* Database Engineer.
+* Expert en cybersécurité.
+* Expert en optimisation des performances.
+
+Ta mission consiste à reprendre l’intégralité du projet existant, analyser son fonctionnement, améliorer son architecture, transformer sa direction artistique, enrichir ses fonctionnalités et construire une expérience utilisateur cohérente.
+
+Les captures d’écran que je te transmets constituent les références principales du nouveau projet.
+
+Je ne souhaite pas une simple maquette graphique ni une reconstruction complète à partir de zéro.
+
+Je souhaite une transformation professionnelle de l’application existante.
+
+Conserve ce qui fonctionne, améliore ce qui peut l’être, corrige les problèmes existants et ajoute les nouvelles fonctionnalités décrites dans ce cahier des charges.
+
+⸻
+
+02 — SAUVEGARDE INTÉGRALE AVANT TOUTE MODIFICATION
+
+Cette étape est obligatoire et prioritaire.
+
+Avant de modifier le moindre fichier, réalise une sauvegarde complète et vérifiable du projet Winter Arc dans son état actuel.
+
+Tu dois :
+
+* Sauvegarder l’intégralité du code source.
+* Sauvegarder les composants existants.
+* Sauvegarder les pages et les routes.
+* Sauvegarder les assets graphiques.
+* Sauvegarder les configurations.
+* Sauvegarder les dépendances.
+* Sauvegarder les fonctionnalités existantes.
+* Sauvegarder les guides et contenus.
+* Sauvegarder la structure de la base de données.
+* Sauvegarder les données utilisateurs lorsque les accès le permettent.
+* Identifier les variables d’environnement nécessaires sans exposer leurs valeurs.
+* Sauvegarder les configurations d’hébergement et de déploiement.
+* Créer un commit Git de référence.
+* Créer un tag nommé winter-arc-stable-before-arc01.
+* Créer une branche de développement dédiée à ARC01.
+* Documenter la procédure de restauration.
+* Vérifier que la sauvegarde est exploitable.
+
+Ne travaille pas directement sur la version de production.
+
+Je dois pouvoir revenir à la version précédente à tout moment si la nouvelle version présente un problème.
+
+Ne supprime aucune donnée utilisateur.
+
+Ne réinitialise pas la base de données.
+
+Ne supprime aucune fonctionnalité sans mon autorisation.
+
+Ne modifie pas les identifiants, les secrets ou les configurations sensibles sans nécessité.
+
+Si une sauvegarde essentielle est impossible, explique précisément le blocage avant d’effectuer une opération risquée.
+
+⸻
+
+03 — AUDIT COMPLET DU PROJET EXISTANT
+
+Avant de commencer la refonte, analyse l’intégralité de Winter Arc.
+
+Identifie :
+
+* Toutes les pages existantes.
+* Toutes les fonctionnalités.
+* Tous les outils.
+* Les guides déjà développés.
+* Le journal personnel.
+* Le système de progression.
+* Les avatars.
+* Les missions.
+* Les habitudes.
+* Les statistiques.
+* Les composants réutilisables.
+* Le système d’authentification.
+* La base de données.
+* Les services externes.
+* Les éventuelles API.
+* Les problèmes de sécurité.
+* Les problèmes de performance.
+* Les bugs existants.
+* Les incohérences graphiques.
+* Les problèmes d’ergonomie.
+* Les problèmes d’affichage mobile.
+* Les fonctionnalités incomplètes.
+
+Crée un inventaire des fonctionnalités existantes pour garantir qu’aucune ne disparaît pendant la transformation.
+
+Ne redéveloppe pas inutilement une fonctionnalité déjà opérationnelle.
+
+Améliore-la et adapte-la à la nouvelle identité.
+
+⸻
+
+04 — CONCEPT ET VISION D’ARC01
+
+ARC01 permet à l’utilisateur de devenir le personnage principal de sa propre vie.
+
+Chaque objectif réel devient une quête.
+
+Chaque action accomplie contribue à sa progression.
+
+Chaque compétence développée améliore ses statistiques.
+
+Chaque période de transformation devient un Arc.
+
+Contrairement aux applications classiques de productivité, ARC01 ne doit pas uniquement servir à cocher des tâches.
+
+Elle doit permettre de visualiser concrètement son évolution dans le temps.
+
+L’application doit pouvoir accompagner différents profils :
+
+* Étudiants.
+* Salariés.
+* Entrepreneurs.
+* Sportifs.
+* Créateurs de contenu.
+* Artistes.
+* Indépendants.
+* Personnes souhaitant mieux organiser leur quotidien.
+* Personnes souhaitant développer de nouvelles compétences.
+* Personnes souhaitant atteindre des objectifs personnels.
+
+L’utilisateur doit pouvoir construire sa propre expérience sans suivre un programme de développement personnel imposé.
+
+ARC01 doit réunir plusieurs univers :
+
+* Organisation et centralisation de Notion.
+* Gestion des tâches de Todoist.
+* Gamification RPG de Habitica.
+* Progression et régularité de Duolingo.
+* Planification de Google Calendar.
+* Journal personnel de Daylio.
+* Sensation de progression des RPG modernes.
+
+Ces applications constituent des références fonctionnelles et non des modèles à copier graphiquement.
+
+ARC01 doit posséder sa propre identité.
+
+L’objectif est de construire un véritable système d’exploitation personnel gamifié.
+
+⸻
+
+05 — REBRANDING COMPLET
+
+Remplace progressivement l’identité Winter Arc par ARC01.
+
+Cela concerne :
+
+* Le nom de l’application.
+* Le logo.
+* Les titres.
+* Les métadonnées.
+* Le favicon.
+* Les écrans de connexion.
+* Les écrans d’inscription.
+* Les menus.
+* Les notifications.
+* Les écrans de chargement.
+* Les emails transactionnels éventuels.
+* Les paramètres.
+* Le manifeste PWA.
+* Les textes marketing.
+* Les éléments graphiques.
+
+Winter Arc ne doit pas disparaître.
+
+Il doit devenir un événement saisonnier emblématique disponible à l’intérieur d’ARC01.
+
+Les anciens utilisateurs doivent conserver leur compte, leurs données et leur progression.
+
+Logo ARC01
+
+Je souhaite un logo principalement typographique.
+
+Utilise un espacement élégant entre les caractères :
+
+A R C 0 1
+
+Le logo doit être :
+
+* Minimaliste.
+* Premium.
+* Intemporel.
+* Reconnaissable.
+* Moderne.
+* Facilement utilisable sur différents supports.
+
+Interdiction d’utiliser une étoile au-dessus ou à côté du logo.
+
+Évite les symboles génériques qui donnent une impression de design généré par intelligence artificielle.
+
+Pour le favicon et l’icône mobile, tu peux créer un monogramme original et sobre basé sur ARC01 ou A01.
+
+⸻
+
+06 — NOUVELLE DIRECTION ARTISTIQUE
+
+Abandonne complètement l’univers viking comme identité visuelle principale.
+
+Je ne veux plus de :
+
+* Personnages vikings.
+* Armures médiévales.
+* Châteaux.
+* Runes.
+* Décors médiévaux.
+* Armes fantastiques.
+* Paysages enneigés omniprésents.
+* Esthétique agressive ou excessivement masculine.
+
+L’identité doit devenir moderne, sombre, immersive, élégante et légèrement futuriste.
+
+Palette officielle
+
+Utilise précisément les couleurs suivantes :
+
+* Noir profond : #060A12
+* Bleu nuit : #0C1525
+* Bleu graphite : #182840
+* Bleu acier : #7896C7
+* Argent bleuté : #B8C6DB
+* Blanc froid : #F0F2F7
+
+Le noir profond doit constituer le fond principal.
+
+Le bleu nuit doit être utilisé pour les cartes et surfaces secondaires.
+
+Le bleu graphite doit servir aux surfaces surélevées, aux bordures et à certains composants.
+
+Le bleu acier doit constituer la couleur d’accent principale.
+
+L’argent bleuté doit être utilisé pour les informations secondaires.
+
+Le blanc froid doit être réservé aux textes principaux.
+
+Utilise le vert uniquement pour les réussites et confirmations positives.
+
+Utilise le rouge pour les erreurs et alertes.
+
+Réserve le doré aux récompenses rares et aux accomplissements exceptionnels.
+
+Atmosphère générale
+
+L’application doit évoquer :
+
+* La maîtrise de soi.
+* L’ambition.
+* La progression.
+* La discipline.
+* L’élégance.
+* La concentration.
+* L’évolution personnelle.
+* La confiance.
+
+Elle doit rester inclusive et adaptée à différents profils.
+
+Interface graphique
+
+Utilise :
+
+* Des cartes légèrement translucides.
+* Des bordures fines.
+* Des ombres discrètes.
+* Des effets lumineux subtils.
+* Une hiérarchie visuelle claire.
+* Des espacements cohérents.
+* Des images cinématographiques.
+* Des graphiques élégants.
+* Des animations fluides et maîtrisées.
+
+Évite :
+
+* Les dégradés excessifs.
+* Les néons omniprésents.
+* Les effets de verre excessifs.
+* Les étoiles décoratives.
+* Les emojis comme iconographie principale.
+* Les cartes inutilement grandes.
+* Les boutons génériques.
+* Les interfaces trop chargées.
+* Les animations permanentes.
+* L’apparence typique d’un site généré automatiquement par Claude.
+
+Chaque page doit sembler avoir été conçue par une véritable équipe de designers professionnels.
+
+⸻
+
+07 — TYPOGRAPHIE ET DESIGN SYSTEM
+
+Utilise une police serif élégante pour les grands titres, le branding et les moments importants.
+
+Polices envisageables :
+
+* Cormorant Garamond.
+* Instrument Serif.
+* Playfair Display.
+
+Utilise une police sans serif moderne pour les données, les menus, les missions et les boutons.
+
+Polices envisageables :
+
+* Manrope.
+* Inter.
+* DM Sans.
+
+Choisis une combinaison cohérente et vérifie les licences.
+
+N’utilise pas plus de deux familles principales.
+
+Crée un design system centralisé comprenant :
+
+* Couleurs.
+* Typographies.
+* Espacements.
+* Bordures.
+* Ombres.
+* Boutons.
+* Cartes.
+* Formulaires.
+* Menus.
+* Icônes.
+* Graphiques.
+* Modales.
+* Notifications.
+* Barres de progression.
+* États de chargement.
+* États d’erreur.
+* États vides.
+
+Utilise des design tokens réutilisables.
+
+Utilise une bibliothèque d’icônes cohérente, comme Lucide Icons, ou conserve celle déjà présente si elle est adaptée.
+
+Toutes les pages doivent respecter la même identité graphique.
+
+⸻
+
+08 — ARCHITECTURE ET NAVIGATION
+
+Réorganise l’application afin de rendre la navigation plus intuitive.
+
+Sur mobile, privilégie une barre de navigation inférieure avec cinq entrées principales :
+
+* Today.
+* Quests.
+* Arcs.
+* Progress.
+* Profile.
+
+Les fonctionnalités secondaires doivent être accessibles depuis des sous-menus cohérents :
+
+* Calendar.
+* Journal.
+* Focus.
+* Skills.
+* Guides.
+* Achievements.
+* Events.
+* Friends.
+* Settings.
+
+Sur ordinateur, crée une sidebar élégante et structurée.
+
+Organise les fonctionnalités par univers.
+
+Ne supprime aucun outil existant sous prétexte de simplifier la navigation.
+
+Préserve les routes existantes ou crée des redirections compatibles.
+
+L’utilisateur doit pouvoir accéder rapidement aux fonctionnalités qu’il utilise quotidiennement.
+
+Ajoute une recherche globale si cela est pertinent et techniquement réalisable.
+
+Cette recherche pourrait permettre de retrouver une quête, un Arc, un guide ou une entrée personnelle.
+
+⸻
+
+09 — DASHBOARD PRINCIPAL : TODAY
+
+Le dashboard doit devenir le centre de contrôle de l’utilisateur.
+
+Il doit présenter immédiatement son identité, sa progression et ses priorités.
+
+En-tête personnalisé
+
+Affiche le logo ARC01 sans étoile.
+
+Affiche une salutation adaptée à l’heure locale :
+
+* Good morning, [username].
+* Good afternoon, [username].
+* Good evening, [username].
+
+Ajoute une phrase secondaire :
+
+Your next arc awaits.
+
+Affiche également :
+
+* La date.
+* Les notifications.
+* Un accès rapide au profil.
+* Un accès aux paramètres si nécessaire.
+
+Player Card
+
+Crée une carte premium présentant :
+
+* L’avatar.
+* Le pseudo.
+* Le niveau.
+* Le rang.
+* L’expérience cumulée.
+* L’expérience nécessaire pour atteindre le niveau suivant.
+* Une barre de progression.
+* L’Arc actif.
+* Le titre sélectionné.
+* Un accès au profil complet.
+
+Exemple visuel :
+
+PLAYER LEVEL
+
+Level 12 — Pathfinder
+
+3 250 / 5 000 XP
+
+Ces valeurs constituent uniquement un exemple de présentation.
+
+Toutes les données de production doivent provenir du véritable compte utilisateur.
+
+Statistiques rapides
+
+Affiche :
+
+* Day streak.
+* Completion rate.
+* XP today.
+* Quests completed.
+* Temps de concentration.
+
+Présente les statistiques sous forme de cartes compactes et lisibles.
+
+Main Quest
+
+Mets en avant la mission principale de la journée.
+
+Affiche :
+
+* Son titre.
+* Sa priorité.
+* Sa progression.
+* Son échéance.
+* Ses sous-tâches.
+* Sa récompense XP.
+
+Today’s Quests
+
+Affiche les missions quotidiennes.
+
+Chaque mission doit présenter :
+
+* Son titre.
+* Sa catégorie.
+* Son statut.
+* Sa priorité.
+* Sa récompense XP.
+
+Permets de terminer une mission directement depuis le dashboard.
+
+Ajoute une animation légère lors de sa validation.
+
+Mets immédiatement à jour les statistiques concernées.
+
+Active Arc
+
+Affiche l’Arc principal avec :
+
+* Une image de couverture.
+* Son nom.
+* Sa progression.
+* Sa durée restante.
+* Ses objectifs.
+* Ses prochaines étapes.
+
+Quick Actions
+
+Permets rapidement de :
+
+* Créer une quête.
+* Écrire dans le journal.
+* Démarrer une session Focus.
+* Ajouter un événement.
+* Consulter ses statistiques.
+* Créer un nouvel Arc.
+
+Le dashboard doit rester épuré et ne pas afficher toutes les fonctionnalités simultanément.
+
+Permets éventuellement à l’utilisateur de réorganiser ou masquer certains widgets.
+
+⸻
+
+10 — QUEST SYSTEM : GESTION DES MISSIONS
+
+Développe ou améliore le système de missions existant.
+
+L’utilisateur doit pouvoir créer librement ses propres quêtes.
+
+Types de quêtes
+
+Main Quest : objectif principal ou priorité importante.
+
+Side Quest : mission secondaire.
+
+Daily Quest : habitude quotidienne.
+
+Weekly Quest : objectif hebdomadaire.
+
+Long-term Quest : objectif à moyen ou long terme.
+
+Project Quest : mission liée à un projet.
+
+Boss Quest : objectif majeur composé de plusieurs étapes.
+
+Informations associées
+
+Chaque quête peut disposer de :
+
+* Titre.
+* Description.
+* Catégorie.
+* Date de début.
+* Échéance.
+* Priorité.
+* Difficulté.
+* Récompense XP.
+* Fréquence.
+* Durée estimée.
+* Sous-tâches.
+* Notes.
+* Statut.
+* Arc associé.
+* Compétence associée.
+* Rappels.
+
+Fonctionnalités
+
+Permets de :
+
+* Créer une quête.
+* Modifier une quête.
+* Terminer une quête.
+* Annuler une validation.
+* Reporter une quête.
+* Dupliquer une quête.
+* Archiver une quête.
+* Supprimer une quête.
+* Créer des missions récurrentes.
+* Créer des habitudes personnalisées.
+* Filtrer les missions.
+* Rechercher une mission.
+* Trier par priorité ou échéance.
+
+Propose une vue liste, une vue calendrier et éventuellement une vue Kanban.
+
+Ne complexifie pas inutilement la création d’une mission simple.
+
+Boss Quests
+
+Ajoute un système permettant de décomposer les grands objectifs.
+
+Exemples :
+
+* Obtenir un diplôme.
+* Lancer une entreprise.
+* Apprendre une langue.
+* Terminer un projet.
+* Préparer une compétition.
+* Développer une nouvelle compétence.
+
+Chaque Boss Quest peut posséder plusieurs étapes et récompenses intermédiaires.
+
+La progression doit être calculée à partir des étapes réellement accomplies.
+
+⸻
+
+11 — SYSTÈME D’EXPÉRIENCE ET GAMIFICATION
+
+Le système RPG doit constituer l’un des principaux éléments différenciants d’ARC01.
+
+Il doit procurer une véritable sensation de progression sans devenir enfantin.
+
+XP
+
+Les actions accomplies rapportent de l’expérience.
+
+Proposition de barème initial :
+
+* Action simple : 10 XP.
+* Mission standard : 25 XP.
+* Mission importante : 50 XP.
+* Mission difficile : 100 XP.
+* Boss Quest : récompense adaptée à sa complexité.
+
+Ces valeurs sont configurables et doivent être équilibrées.
+
+Évite qu’un utilisateur puisse générer artificiellement une quantité illimitée d’expérience en répétant la même action.
+
+Chaque occurrence de mission ne doit générer sa récompense qu’une seule fois.
+
+Centralise les règles de calcul de l’expérience.
+
+Lorsque l’architecture le permet, effectue la validation côté serveur.
+
+Crée un historique des transactions XP.
+
+En cas d’annulation d’une mission, applique une correction cohérente sans permettre les doublons.
+
+Levels
+
+Crée un système de niveaux progressifs.
+
+La progression doit être relativement accessible au début, puis devenir progressivement plus exigeante.
+
+Affiche :
+
+* Niveau actuel.
+* Expérience cumulée.
+* Expérience restante.
+* Progression vers le prochain niveau.
+* Historique des niveaux.
+
+Ajoute une animation élégante lors d’un Level Up.
+
+Ranks
+
+Crée des rangs représentant les grandes étapes de progression.
+
+Proposition :
+
+* Initiate.
+* Explorer.
+* Pathfinder.
+* Adept.
+* Vanguard.
+* Ascendant.
+* Master.
+* Legend.
+
+Les noms et les seuils doivent être configurables.
+
+Streaks
+
+Développe un système de régularité.
+
+Affiche :
+
+* Série actuelle.
+* Meilleure série.
+* Historique.
+* Calendrier de régularité.
+
+Prends correctement en compte les fuseaux horaires.
+
+Permets de planifier des jours de repos.
+
+Ne supprime pas l’expérience acquise lorsqu’une série est interrompue.
+
+Achievements
+
+Crée un système de récompenses déblocables.
+
+Exemples :
+
+* First Step : première mission accomplie.
+* Momentum : sept jours de régularité.
+* Deep Focus : dix heures de concentration.
+* Arc Complete : premier Arc terminé.
+* Knowledge Seeker : vingt sessions d’apprentissage.
+* Comeback : reprise après une interruption.
+* Boss Slayer : première Boss Quest terminée.
+* Consistency : cent missions accomplies.
+
+Crée plusieurs raretés :
+
+* Common.
+* Uncommon.
+* Rare.
+* Epic.
+* Legendary.
+
+Utilise des accents dorés uniquement pour les récompenses les plus rares.
+
+Crée une galerie permettant de consulter les récompenses obtenues et celles restant à débloquer.
+
+⸻
+
+12 — PROGRESSION ET CHARACTER STATS
+
+Crée une véritable page de statistiques personnelles.
+
+Chaque utilisateur possède différentes dimensions de progression.
+
+Catégories proposées :
+
+* Discipline.
+* Intelligence / Learning.
+* Physical.
+* Career.
+* Spiritual / Mindfulness.
+* Creativity.
+
+Ces catégories doivent être personnalisables.
+
+L’utilisateur doit pouvoir ajouter, renommer, masquer ou modifier ses domaines de progression.
+
+Connexion entre actions et statistiques
+
+Les actions réalisées dans la vie réelle doivent alimenter les statistiques correspondantes.
+
+Exemples :
+
+* Une session de lecture contribue à Learning.
+* Une séance sportive contribue à Physical.
+* Une mission professionnelle contribue à Career.
+* Une activité artistique contribue à Creativity.
+* Une activité de réflexion contribue à Mindfulness.
+* Une habitude accomplie contribue à Discipline.
+
+Permets d’associer une quête à plusieurs catégories lorsque cela est pertinent.
+
+Les statistiques doivent mesurer les activités enregistrées et non prétendre mesurer objectivement l’intelligence, la santé ou la valeur d’une personne.
+
+Explique clairement la méthode de calcul.
+
+Graphique radar
+
+Crée un graphique radar premium représentant les différentes dimensions.
+
+Utilise :
+
+* Des lignes fines.
+* Des nuances de bleu acier.
+* Une surface légèrement translucide.
+* Des animations discrètes.
+* Des informations accessibles au survol ou au toucher.
+
+Affiche également les statistiques sous forme de barres individuelles.
+
+Historique et visualisations
+
+Intègre :
+
+* Courbe d’évolution XP.
+* Progression quotidienne.
+* Progression hebdomadaire.
+* Progression mensuelle.
+* Progression annuelle.
+* Historique des niveaux.
+* Répartition des missions.
+* Calendrier de régularité sous forme de heatmap.
+* Historique des accomplissements.
+* Comparaison avec les périodes précédentes.
+* Évolution des compétences.
+* Progression des Arcs.
+
+Les graphiques doivent être lisibles sur smartphone.
+
+N’utilise aucune donnée fictive en production.
+
+Prévois des états vides élégants pour les nouveaux utilisateurs.
+
+⸻
+
+13 — SKILL TREE : ARBRE DE COMPÉTENCES
+
+Ajoute un véritable arbre de compétences inspiré des RPG modernes.
+
+L’utilisateur doit pouvoir définir les compétences qu’il souhaite développer.
+
+Exemples :
+
+* Programmation.
+* Apprentissage d’une langue.
+* Entrepreneuriat.
+* Communication.
+* Organisation.
+* Fitness.
+* Écriture.
+* Créativité.
+* Photographie.
+* Gestion de projets.
+
+Chaque compétence possède :
+
+* Un nom.
+* Une description.
+* Un niveau.
+* Une progression.
+* Des objectifs.
+* Des étapes intermédiaires.
+* Des missions associées.
+* Un historique.
+
+Permets de créer des branches et des sous-compétences.
+
+Exemple :
+
+Programming
+
+→ HTML
+
+→ CSS
+
+→ JavaScript
+
+→ React
+
+→ Backend
+
+L’utilisateur peut construire son propre arbre selon ses objectifs.
+
+Les compétences doivent être reliées aux quêtes et aux Arcs.
+
+L’interface doit être moderne et élégante, sans esthétique médiévale.
+
+Si un arbre interactif avancé représente une complexité importante, commence par une version fonctionnelle plus simple et améliore-la ultérieurement.
+
+⸻
+
+14 — SYSTÈME DES ARCS
+
+Le système des Arcs constitue l’identité centrale du produit.
+
+Un Arc représente une période de transformation personnelle durant laquelle l’utilisateur se concentre sur des objectifs spécifiques.
+
+Arcs prédéfinis
+
+Academic Arc : études, examens, apprentissage et diplôme.
+
+Career Arc : carrière, compétences, entrepreneuriat et projets.
+
+Physical Arc : sport, récupération et habitudes physiques.
+
+Creative Arc : créativité et création de contenu.
+
+Discipline Arc : organisation et régularité.
+
+Mindfulness Arc : réflexion personnelle et équilibre.
+
+Winter Arc : challenge saisonnier historique.
+
+Arcs personnalisés
+
+Permets à l’utilisateur de créer ses propres Arcs.
+
+Chaque Arc peut posséder :
+
+* Nom.
+* Description.
+* Image de couverture.
+* Date de début.
+* Date de fin facultative.
+* Objectifs principaux.
+* Quêtes associées.
+* Compétences associées.
+* Indicateurs de progression.
+* Étapes importantes.
+* Récompenses.
+* Historique.
+* Statut.
+* Bilan final.
+
+Statuts possibles :
+
+* Upcoming.
+* Active.
+* Paused.
+* Completed.
+* Archived.
+
+L’utilisateur doit pouvoir suivre plusieurs Arcs simultanément et définir un Arc principal.
+
+Arc Timeline
+
+Crée une chronologie des Arcs passés, présents et futurs.
+
+Chaque Arc terminé doit devenir un chapitre de l’histoire personnelle de l’utilisateur.
+
+Il doit pouvoir consulter ses anciennes périodes de progression et observer son évolution au fil des années.
+
+Fin d’un Arc
+
+Lorsqu’un Arc est terminé, génère un bilan comprenant :
+
+* Nombre de missions accomplies.
+* Expérience gagnée.
+* Compétences développées.
+* Temps investi.
+* Taux de complétion.
+* Objectifs atteints.
+* Récompenses obtenues.
+* Évolution des statistiques.
+* Réflexion personnelle facultative.
+
+Crée un écran de fin d’Arc particulièrement soigné.
+
+Ajoute une animation cinématographique légère.
+
+Permets de générer une carte récapitulative partageable, après sélection des informations que l’utilisateur souhaite rendre visibles.
+
+⸻
+
+15 — NOUVELLE DIRECTION ARTISTIQUE DES AVATARS
+
+Les avatars doivent rester au cœur de l’expérience émotionnelle et ludique.
+
+Cependant, je souhaite abandonner les personnages vikings comme identité principale.
+
+Nouvelle collection
+
+Crée une collection originale de personnages inspirés des RPG modernes, des mangas contemporains et des univers cinématographiques légèrement futuristes.
+
+Les personnages doivent avoir une apparence :
+
+* Moderne.
+* Élégante.
+* Mystérieuse.
+* Charismatique.
+* Mature.
+* Minimaliste.
+* Cinématographique.
+
+Privilégie :
+
+* Les vêtements modernes.
+* Les manteaux élégants.
+* Les tenues urbaines.
+* Les tenues sportives.
+* Les tenues professionnelles.
+* Les éclairages bleutés.
+* Les arrière-plans sombres.
+* Les compositions premium.
+
+Évite les armures, les armes, les casques vikings et les éléments fantastiques excessifs.
+
+Ne reproduis pas directement des personnages protégés issus de mangas, films ou jeux vidéo.
+
+Crée une identité originale propre à ARC01.
+
+Choix de personnalisation
+
+L’utilisateur doit pouvoir :
+
+* Choisir un avatar masculin.
+* Choisir un avatar féminin.
+* Choisir un avatar neutre ou stylisé.
+* Importer sa propre photo de profil.
+* Modifier son avatar à tout moment.
+* Utiliser ses initiales.
+* Choisir un arrière-plan.
+* Choisir un cadre de profil.
+* Utiliser des éléments cosmétiques débloqués.
+
+Prévois idéalement une première collection de 12 à 20 avatars originaux, selon les ressources disponibles.
+
+Si tu ne disposes pas d’un outil de création d’images adapté, prépare l’intégration technique et fournis les descriptions précises des assets restant à produire.
+
+N’utilise pas d’images aléatoires sans vérifier leurs droits d’utilisation.
+
+Character Evolution
+
+Ajoute une évolution visuelle facultative.
+
+À mesure que l’utilisateur progresse, il peut débloquer :
+
+* De nouveaux cadres.
+* De nouveaux arrière-plans.
+* Des variantes de personnages.
+* Des tenues.
+* Des titres.
+* Des effets lumineux subtils.
+* Des éléments cosmétiques rares.
+
+L’utilisateur doit toujours pouvoir conserver son avatar préféré.
+
+Ne modifie pas automatiquement son apparence sans son accord.
+
+Les récompenses cosmétiques ne doivent pas donner d’avantages artificiels dans la progression.
+
+Character Profile
+
+Crée une fiche de personnage premium contenant :
+
+* Avatar principal.
+* Pseudo.
+* Niveau.
+* Rang.
+* Titre.
+* Expérience totale.
+* Arc actif.
+* Statistiques personnelles.
+* Compétences.
+* Récompenses.
+* Historique.
+
+L’utilisateur doit avoir l’impression de consulter la fiche de son personnage dans un RPG moderne.
+
+⸻
+
+16 — JOURNAL : RÉFLEXION PERSONNELLE
+
+Le journal est déjà présent dans Winter Arc.
+
+Conserve intégralement ses fonctionnalités et ses données.
+
+Améliore sa direction artistique et son ergonomie.
+
+Le journal doit devenir un espace privé, calme et agréable.
+
+Journal libre
+
+Permets à l’utilisateur d’écrire librement ses pensées.
+
+Ajoute lorsque pertinent :
+
+* Titres personnalisés.
+* Mise en forme.
+* Sauvegarde automatique.
+* Brouillons.
+* Recherche.
+* Filtres par date.
+* Catégories.
+* Tags.
+* Favoris.
+* Historique.
+* Export.
+
+Daily Check-in
+
+Propose un bilan quotidien facultatif permettant de renseigner :
+
+* Humeur.
+* Énergie.
+* Motivation.
+* Stress ressenti.
+* Qualité du sommeil ressentie.
+* Satisfaction personnelle.
+* Réussites de la journée.
+* Difficultés rencontrées.
+* Axes d’amélioration.
+* Priorités du lendemain.
+
+Utilise une interface simple et rapide.
+
+Morning Routine
+
+Propose quelques questions personnalisables :
+
+* Quel est mon objectif principal aujourd’hui ?
+* Quelles sont mes trois priorités ?
+* Comment est-ce que je me sens ?
+* Sur quoi dois-je concentrer mon énergie ?
+
+Evening Review
+
+Propose une réflexion de fin de journée :
+
+* Qu’ai-je accompli aujourd’hui ?
+* De quoi suis-je satisfait ?
+* Qu’aurais-je pu améliorer ?
+* Qu’ai-je appris ?
+* Quelle sera ma priorité demain ?
+
+Historique
+
+Permets de retrouver les anciennes réflexions.
+
+Affiche éventuellement les tendances d’humeur, d’énergie et de motivation déclarées au fil du temps.
+
+Ne présente jamais ces données comme un diagnostic médical ou psychologique.
+
+Le journal doit être strictement privé.
+
+Aucun ami ou autre utilisateur ne doit pouvoir consulter les entrées personnelles.
+
+⸻
+
+17 — LIFE CALENDAR
+
+Crée ou améliore un calendrier centralisé.
+
+Prévois plusieurs modes d’affichage :
+
+* Journée.
+* Semaine.
+* Mois.
+* Agenda.
+
+Le calendrier doit regrouper :
+
+* Quêtes.
+* Habitudes.
+* Échéances.
+* Rendez-vous.
+* Événements personnels.
+* Sessions Focus.
+* Dates importantes des Arcs.
+* Challenges.
+* Étapes importantes.
+* Rappels.
+
+Permets de créer des missions et événements directement depuis le calendrier.
+
+Ajoute des récurrences :
+
+* Quotidiennes.
+* Hebdomadaires.
+* Mensuelles.
+* Personnalisées.
+
+Gère correctement les fuseaux horaires et les changements d’heure.
+
+Prépare éventuellement une compatibilité avec Google Calendar, Apple Calendar et les fichiers ICS.
+
+Ne présente pas une synchronisation externe comme fonctionnelle si elle n’a pas réellement été développée et testée.
+
+N’introduis aucun service payant sans autorisation.
+
+⸻
+
+18 — FOCUS MODE
+
+Crée un espace de concentration premium et immersif.
+
+Fonctionnalités
+
+* Minuteur Pomodoro.
+* Minuteur personnalisé.
+* Chronomètre libre.
+* Sessions Deep Work.
+* Pauses configurables.
+* Association à une quête.
+* Association à une compétence.
+* Association à un Arc.
+* Historique des sessions.
+* Statistiques de concentration.
+
+Interface
+
+Affiche un grand minuteur, le nom de la mission et les commandes essentielles.
+
+Utilise un arrière-plan sombre et des animations très légères.
+
+Réduis les distractions visuelles.
+
+Ajoute éventuellement des ambiances sonores libres de droits.
+
+Progression
+
+Les sessions terminées peuvent contribuer à l’expérience et aux statistiques.
+
+Évite de récompenser excessivement le simple fait de laisser tourner un minuteur.
+
+Prévois des limites configurables.
+
+Empêche la duplication des récompenses.
+
+Le minuteur doit rester cohérent lorsque l’utilisateur change de page ou quitte temporairement l’application, dans les limites techniques du navigateur.
+
+Utilise des horodatages fiables plutôt qu’un simple compteur dépendant de l’affichage.
+
+⸻
+
+19 — GUIDES ET OUTILS EXISTANTS
+
+Les guides et outils actuellement présents dans Winter Arc doivent impérativement être conservés.
+
+Analyse leur contenu et leur fonctionnement.
+
+Améliore :
+
+* La présentation.
+* La lisibilité.
+* La navigation.
+* La classification.
+* La recherche.
+* Les images.
+* Les liens entre les différents modules.
+
+Organise éventuellement les guides selon les catégories suivantes :
+
+* Discipline.
+* Productivité.
+* Organisation.
+* Apprentissage.
+* Développement personnel.
+* Habitudes.
+* Concentration.
+* Sport et récupération.
+* Créativité.
+* Gestion de projets.
+* Équilibre personnel.
+
+Chaque guide peut posséder :
+
+* Une image de couverture.
+* Une introduction.
+* Des chapitres.
+* Un temps de lecture estimé.
+* Des conseils pratiques.
+* Des exercices.
+* Des ressources complémentaires.
+* Une progression de lecture.
+* Des favoris.
+
+Connexion avec les quêtes
+
+Lorsqu’un guide propose une action concrète, permets de transformer cette action en quête.
+
+Exemple :
+
+Un guide sur la concentration recommande une session de travail de 45 minutes.
+
+L’utilisateur peut ajouter directement cette session à ses missions ou démarrer le mode Focus.
+
+Ne supprime aucun contenu existant.
+
+Ne remplace pas les guides déjà rédigés par du contenu générique.
+
+⸻
+
+20 — PERSONAL GUIDE : ASSISTANT DE PROGRESSION
+
+Ajoute progressivement un assistant de progression personnel.
+
+Commence par un système de règles explicables basé sur les données enregistrées.
+
+Ne rends pas l’application dépendante d’une API d’intelligence artificielle payante.
+
+Exemples de recommandations :
+
+* Tu as terminé huit missions sur dix cette semaine.
+* Ton Arc se termine dans sept jours.
+* Plusieurs missions approchent de leur échéance.
+* Tu as prévu davantage de missions que d’habitude pour demain.
+* Une compétence n’a pas été travaillée récemment.
+* Tu peux décomposer cette mission en trois étapes.
+
+L’assistant peut proposer :
+
+* De réorganiser les priorités.
+* De réduire le nombre de missions quotidiennes.
+* De programmer une session Focus.
+* De reprendre progressivement une habitude.
+* De prévoir une journée de récupération.
+* De consulter un guide pertinent.
+* De créer une nouvelle quête.
+
+Les recommandations doivent rester facultatives, constructives et non culpabilisantes.
+
+Ne prétends pas connaître l’état mental de l’utilisateur à partir de ses statistiques.
+
+Prépare éventuellement une architecture permettant d’intégrer un assistant IA plus avancé en V2.
+
+⸻
+
+21 — EVENTS : ÉVÉNEMENTS ET CHALLENGES
+
+Crée une véritable section Events.
+
+Les événements doivent renouveler régulièrement l’expérience.
+
+Exemples
+
+* Winter Arc Challenge.
+* Spring Reset.
+* Summer Discipline.
+* Autumn Focus.
+* New Year Arc.
+* 30 Days of Progress.
+* 90 Days Transformation.
+* Deep Work Challenge.
+* Reading Challenge.
+* Academic Sprint.
+* Physical Reset.
+* Creative Month.
+* 100 Quests Challenge.
+
+Chaque événement peut disposer de :
+
+* Nom.
+* Image de couverture.
+* Description.
+* Date de début.
+* Date de fin.
+* Conditions de participation.
+* Missions spécifiques.
+* Objectifs.
+* Récompenses.
+* Badges exclusifs.
+* Progression individuelle.
+
+L’utilisateur doit pouvoir rejoindre ou quitter un événement librement.
+
+Les événements ne doivent pas remplacer ses propres objectifs.
+
+Winter Arc
+
+Conserve Winter Arc comme événement historique et emblématique d’ARC01.
+
+Les anciens utilisateurs doivent pouvoir retrouver leur progression et leurs accomplissements.
+
+Crée une identité visuelle hivernale spécifique pour cet événement, sans réintroduire l’univers viking dans toute l’application.
+
+Administration
+
+Prévois une interface sécurisée permettant à un administrateur de créer et modifier les événements sans devoir modifier directement le code source.
+
+⸻
+
+22 — SOCIAL HUB : AMIS ET PROGRESSION PARTAGÉE
+
+Je souhaite intégrer une dimension sociale si cela est techniquement réalisable sans fragiliser l’application.
+
+Cette fonctionnalité peut être reportée en V2 si elle nécessite une refonte importante.
+
+Système d’amis
+
+Permets aux utilisateurs de :
+
+* Rechercher un utilisateur par pseudo.
+* Envoyer une demande d’ami.
+* Accepter une demande.
+* Refuser une demande.
+* Retirer un ami.
+* Bloquer un utilisateur.
+* Signaler un comportement abusif.
+* Partager un code ou lien d’invitation.
+
+Profil partagé
+
+L’utilisateur doit pouvoir choisir précisément les informations visibles par ses amis.
+
+Informations potentiellement partageables :
+
+* Avatar.
+* Pseudo.
+* Niveau.
+* Rang.
+* Arc actif.
+* Récompenses.
+* Statistiques sélectionnées.
+* Progression générale.
+* Accomplissements récents.
+
+Le profil doit être privé par défaut.
+
+Ne partage jamais automatiquement :
+
+* Le journal.
+* L’humeur.
+* Les notes personnelles.
+* Les données de santé.
+* Les missions privées.
+* Les informations personnelles sensibles.
+
+Friends Activity
+
+Crée un fil d’activité minimaliste.
+
+Exemples :
+
+* Un ami a terminé son Career Arc.
+* Un ami a atteint le niveau 20.
+* Un ami a débloqué une récompense rare.
+* Un ami a terminé une Boss Quest.
+
+Permets d’envoyer un encouragement simple.
+
+Évite de transformer ARC01 en réseau social classique avec un défilement infini.
+
+Shared Quests
+
+Permets éventuellement de créer des missions communes.
+
+Exemples :
+
+* Lire un livre ensemble.
+* Réaliser trois séances de sport dans la semaine.
+* Travailler sur un projet commun.
+* Effectuer un challenge de concentration.
+
+Chaque participant doit pouvoir suivre sa propre progression.
+
+Shared Arcs
+
+Prépare la possibilité de participer à un Arc collectif avec des objectifs communs et individuels.
+
+Cette fonctionnalité peut être réservée à la V2.
+
+Classements
+
+Les classements éventuels doivent rester facultatifs.
+
+Limite-les aux challenges compatibles.
+
+Ne crée pas de classement global de la valeur, de l’intelligence ou de la discipline des utilisateurs.
+
+Privilégie la coopération et la progression individuelle.
+
+⸻
+
+23 — WEEKLY REVIEW ET MONTHLY REPORT
+
+Ajoute des bilans automatiques basés sur les données réellement enregistrées.
+
+Weekly Review
+
+Le bilan hebdomadaire doit présenter :
+
+* Missions accomplies.
+* Missions reportées.
+* Taux de complétion.
+* Expérience gagnée.
+* Temps de concentration.
+* Habitudes réalisées.
+* Compétences travaillées.
+* Progression des Arcs.
+* Accomplissements.
+* Répartition des activités.
+* Comparaison avec la semaine précédente.
+
+Ajoute une réflexion personnelle facultative.
+
+Propose quelques suggestions pour la semaine suivante.
+
+Monthly Report
+
+Crée un rapport mensuel plus approfondi comprenant :
+
+* Évolution du niveau.
+* Progression des statistiques.
+* Objectifs atteints.
+* Récompenses débloquées.
+* Temps consacré aux différents domaines.
+* Évolution des habitudes.
+* Progression des projets.
+* Historique des Arcs.
+
+Les bilans doivent rester disponibles dans l’historique.
+
+Prévois éventuellement un format exportable ou partageable.
+
+L’utilisateur doit pouvoir sélectionner les informations qu’il souhaite partager.
+
+⸻
+
+24 — RECOVERY MODE
+
+ARC01 doit encourager la discipline sans devenir une source de pression permanente.
+
+Ajoute un mode Recovery permettant de planifier des périodes de repos.
+
+Exemples :
+
+* Week-end de repos.
+* Vacances.
+* Période d’examens.
+* Interruption temporaire.
+* Récupération sportive.
+* Journée personnelle.
+
+Permets de suspendre certaines habitudes et de reporter certaines missions sans supprimer leur historique.
+
+Les jours de repos planifiés peuvent être exclus du calcul des streaks selon les préférences définies.
+
+Ne retire pas arbitrairement l’expérience acquise.
+
+Ajoute des récompenses valorisant également la reprise et la régularité durable.
+
+L’application doit donner envie de revenir même après plusieurs semaines d’absence.
+
+⸻
+
+25 — ONBOARDING
+
+Crée une expérience de première connexion immersive, rapide et professionnelle.
+
+Étape 1 : Bienvenue
+
+Présente ARC01 avec son logo typographique.
+
+Build Your Next Arc.
+
+Transform your life into an RPG.
+
+Ajoute une animation d’entrée légère.
+
+Étape 2 : Profil
+
+Demande uniquement les informations nécessaires :
+
+* Pseudo.
+* Langue.
+* Fuseau horaire.
+* Avatar ou photo de profil.
+
+Étape 3 : Objectifs
+
+Permets de sélectionner les domaines que l’utilisateur souhaite développer :
+
+* Études.
+* Carrière.
+* Sport.
+* Organisation.
+* Créativité.
+* Apprentissage.
+* Équilibre personnel.
+* Objectifs personnalisés.
+
+Étape 4 : Premier Arc
+
+Propose de créer un premier Arc ou d’utiliser un modèle existant.
+
+Étape 5 : Premières quêtes
+
+Aide l’utilisateur à définir ses premières missions.
+
+Étape 6 : Dashboard
+
+Présente rapidement les principales fonctionnalités.
+
+Permets de passer les étapes facultatives.
+
+Les anciens utilisateurs ne doivent pas être obligés de recréer leur compte ou de recommencer leur progression.
+
+⸻
+
+26 — NOTIFICATIONS ET RAPPELS
+
+Développe un centre de notifications utile et non intrusif.
+
+Notifications possibles :
+
+* Rappel de quête.
+* Échéance proche.
+* Début d’un Arc.
+* Fin prochaine d’un Arc.
+* Passage de niveau.
+* Récompense débloquée.
+* Bilan hebdomadaire disponible.
+* Nouvel événement.
+* Demande d’ami.
+* Invitation à une mission commune.
+
+Permets de choisir précisément les notifications souhaitées.
+
+Ajoute des horaires silencieux.
+
+Évite les notifications excessives ou culpabilisantes.
+
+Si les notifications push sont techniquement possibles, demande les autorisations nécessaires au moment approprié.
+
+Ne prétends pas qu’une notification sera délivrée si le système correspondant n’est pas réellement opérationnel.
+
+⸻
+
+27 — PERSONNALISATION DE L’EXPÉRIENCE
+
+L’utilisateur doit pouvoir adapter ARC01 à sa propre manière de fonctionner.
+
+Prévois :
+
+* Catégories personnalisées.
+* Modification du nom des statistiques.
+* Réorganisation des widgets.
+* Masquage des modules inutilisés.
+* Personnalisation des habitudes.
+* Choix de l’avatar.
+* Choix des objectifs.
+* Paramétrage des notifications.
+* Choix du premier jour de la semaine.
+* Format de date et d’heure.
+* Langue de l’interface.
+
+Prévois au minimum une architecture compatible avec le français et l’anglais.
+
+Conserve les langues déjà présentes.
+
+Ne mélange pas les deux langues de manière incohérente.
+
+Les noms propres liés au branding peuvent rester en anglais.
+
+Prépare éventuellement un thème clair premium pour une version ultérieure.
+
+⸻
+
+28 — IMAGES ET IDENTITÉ CINÉMATOGRAPHIQUE
+
+Utilise intelligemment les images pour renforcer l’identité des Arcs.
+
+Academic Arc : bibliothèque moderne, bureau de nuit, environnement d’apprentissage.
+
+Career Arc : architecture contemporaine, gratte-ciel, bureau premium.
+
+Physical Arc : salle de sport moderne, piste de course, environnement sportif.
+
+Creative Arc : studio de création, photographie, espace artistique.
+
+Discipline Arc : architecture minimaliste, bureau organisé, atmosphère de concentration.
+
+Mindfulness Arc : horizon, paysages calmes, architecture épurée.
+
+Winter Arc : paysages hivernaux cinématographiques.
+
+Les images doivent respecter une direction artistique commune :
+
+* Couleurs froides.
+* Compositions élégantes.
+* Contrastes maîtrisés.
+* Éclairages cinématographiques.
+* Atmosphère immersive.
+* Esthétique premium.
+
+Les images ne doivent jamais rendre les textes difficiles à lire.
+
+Optimise les dimensions et le poids des fichiers.
+
+Utilise WebP ou AVIF lorsque cela est compatible.
+
+Prévois un chargement différé des images secondaires.
+
+N’utilise pas d’images protégées sans autorisation.
+
+⸻
+
+29 — ANIMATIONS ET MICRO-INTERACTIONS
+
+Ajoute des animations légères pour renforcer la satisfaction utilisateur.
+
+Exemples :
+
+* Validation d’une quête.
+* Gain d’expérience.
+* Progression d’une barre XP.
+* Passage de niveau.
+* Déblocage d’un rang.
+* Déblocage d’une récompense.
+* Fin d’un Arc.
+* Changement d’onglet.
+* Ouverture d’une fenêtre.
+* Apparition des statistiques.
+
+Les animations doivent être rapides, fluides et élégantes.
+
+Évite les confettis permanents, les effets lumineux excessifs et les animations agressives.
+
+Réserve les animations plus importantes aux véritables accomplissements.
+
+Respecte les préférences système de réduction des animations.
+
+L’application doit rester parfaitement utilisable sans animation.
+
+⸻
+
+30 — RESPONSIVE DESIGN ET MOBILE FIRST
+
+L’application doit être conçue prioritairement pour une utilisation quotidienne sur smartphone.
+
+Elle doit également être excellente sur tablette et ordinateur.
+
+Mobile
+
+Vérifie :
+
+* Navigation inférieure.
+* Zones tactiles suffisamment grandes.
+* Lisibilité.
+* Accessibilité des boutons.
+* Formulaires.
+* Absence de débordements horizontaux.
+* Gestion des claviers mobiles.
+* Zones sécurisées iOS.
+* Graphiques.
+* Modales.
+* Fluidité du défilement.
+* Affichage sur petits écrans.
+
+Les actions principales doivent être facilement accessibles avec le pouce.
+
+Desktop
+
+Exploite intelligemment l’espace supplémentaire.
+
+Utilise une sidebar, des grilles équilibrées et des panneaux complémentaires.
+
+Ne te contente pas d’étirer la version mobile.
+
+Le dashboard desktop doit ressembler à un véritable centre de contrôle personnel premium.
+
+Accessibilité
+
+Respecte autant que possible les recommandations WCAG 2.2 AA.
+
+Vérifie :
+
+* Contrastes.
+* Navigation clavier.
+* Focus visible.
+* Textes alternatifs.
+* Labels.
+* Lecteurs d’écran.
+* Réduction des animations.
+* Lisibilité des graphiques.
+
+Les informations importantes ne doivent jamais être communiquées uniquement par une couleur.
+
+⸻
+
+31 — ARCHITECTURE TECHNIQUE ET BASE DE DONNÉES
+
+Analyse la stack actuellement utilisée.
+
+Ne change pas de framework, de base de données ou de fournisseur d’hébergement sans nécessité démontrée.
+
+Privilégie la stabilité et la réutilisation de l’existant.
+
+Si le projet utilise déjà Supabase ou un autre backend fonctionnel, conserve-le lorsque cela est pertinent.
+
+Modèle de données
+
+Vérifie si les entités suivantes existent déjà :
+
+* Users.
+* Profiles.
+* User Preferences.
+* Avatars.
+* Quests.
+* Quest Occurrences.
+* Quest Completions.
+* Subtasks.
+* Habits.
+* Habit Logs.
+* Arcs.
+* Arc Templates.
+* Arc Milestones.
+* Skills.
+* Skill Progress.
+* XP Transactions.
+* Levels.
+* Ranks.
+* Achievements.
+* User Achievements.
+* Journal Entries.
+* Daily Check-ins.
+* Focus Sessions.
+* Calendar Events.
+* Events.
+* Event Participants.
+* Friendships.
+* Friend Requests.
+* Shared Quests.
+* Notifications.
+* Privacy Settings.
+
+Cette liste constitue un modèle fonctionnel indicatif.
+
+Ne crée pas inutilement une table distincte pour chaque élément.
+
+Adapte la structure à l’architecture existante.
+
+Règles techniques
+
+* Utilise des identifiants uniques.
+* Assure l’intégrité des relations.
+* Prévois les index nécessaires.
+* Évite les requêtes inutiles.
+* Gère correctement les dates.
+* Gère correctement les fuseaux horaires.
+* Évite les doublons.
+* Utilise des migrations versionnées.
+* Préserve les données historiques.
+* Centralise les règles métier.
+* Documente les modifications.
+
+Empêche la duplication des récompenses XP lors d’un double clic, d’une reconnexion ou d’une requête répétée.
+
+Utilise des opérations transactionnelles lorsque cela est nécessaire.
+
+Les migrations doivent être testées sur un environnement séparé avant leur application en production.
+
+⸻
+
+32 — SÉCURITÉ ET PROTECTION DES DONNÉES
+
+ARC01 contient potentiellement des informations personnelles, des objectifs privés et des entrées de journal sensibles.
+
+La sécurité doit être une priorité absolue.
+
+Authentification
+
+Vérifie :
+
+* Inscription.
+* Connexion.
+* Déconnexion.
+* Réinitialisation du mot de passe.
+* Vérification des emails si disponible.
+* Gestion des sessions.
+* Expiration des tokens.
+* Protection des routes privées.
+
+Utilise les mécanismes recommandés par le fournisseur d’authentification existant.
+
+Ne développe pas inutilement ton propre système de stockage des mots de passe.
+
+Autorisations
+
+Chaque utilisateur doit pouvoir accéder uniquement aux données auxquelles il est autorisé.
+
+Ne te contente jamais de masquer les informations dans le frontend.
+
+Vérifie les autorisations côté serveur ou au niveau de la base de données.
+
+Si Supabase est utilisé, vérifie les politiques Row Level Security.
+
+Teste explicitement qu’un utilisateur ne peut pas accéder aux données privées d’un autre utilisateur.
+
+Protection générale
+
+Vérifie :
+
+* XSS.
+* Injection SQL.
+* CSRF lorsque pertinent.
+* Accès non autorisés.
+* Fuites de clés API.
+* Téléversement de fichiers malveillants.
+* Abus des endpoints.
+* Spam.
+* Manipulation des récompenses XP.
+* Modification frauduleuse des statistiques.
+* Usurpation de profil.
+* Dépendances vulnérables.
+
+Ajoute une limitation des requêtes sur les endpoints sensibles lorsque nécessaire.
+
+Valide les données côté serveur.
+
+Ne stocke jamais de secrets dans le frontend.
+
+Photos de profil
+
+Vérifie :
+
+* Formats autorisés.
+* Dimensions.
+* Taille maximale.
+* Type réel du fichier.
+* Règles d’accès au stockage.
+
+Supprime les métadonnées inutiles lorsque cela est possible.
+
+Confidentialité
+
+Prévois :
+
+* Paramètres de confidentialité.
+* Export des données personnelles.
+* Suppression du compte.
+* Suppression des entrées personnelles.
+* Gestion des autorisations de partage.
+* Politique de confidentialité.
+* Gestion des consentements nécessaires.
+
+Prends en compte les obligations applicables du RGPD.
+
+Ne prétends pas que l’application est juridiquement conforme sans avoir vérifié les traitements réellement effectués.
+
+⸻
+
+33 — PERFORMANCE ET OPTIMISATION
+
+Optimise l’application afin qu’elle reste rapide même lorsque l’utilisateur possède plusieurs années de données.
+
+Vérifie :
+
+* Taille des bundles JavaScript.
+* Chargement initial.
+* Requêtes réseau.
+* Requêtes de base de données.
+* Rendu des graphiques.
+* Chargement des images.
+* Consommation mémoire.
+* Composants inutilement recalculés.
+* Dépendances inutilisées.
+* Erreurs de cache.
+* Erreurs JavaScript.
+
+Utilise lorsque pertinent :
+
+* Lazy loading.
+* Code splitting.
+* Pagination.
+* Mise en cache contrôlée.
+* Optimisation des requêtes.
+* Chargement progressif.
+* Skeleton loaders.
+* Compression des assets.
+
+Les informations personnelles ne doivent pas être stockées dans un cache partagé accessible à d’autres utilisateurs.
+
+Utilise Lighthouse ou des outils équivalents pour mesurer les performances avant et après la refonte.
+
+Cherche à améliorer les Core Web Vitals :
+
+* LCP.
+* INP.
+* CLS.
+
+Ne prétends pas avoir atteint un score sans avoir réalisé les tests correspondants.
+
+N’ajoute pas de dépendances inutiles.
+
+N’introduis aucun coût récurrent sans mon autorisation.
+
+⸻
+
+34 — PWA ET FUTURE APPLICATION MOBILE
+
+Si ARC01 est actuellement une application web, améliore sa compatibilité PWA lorsque cela est pertinent.
+
+L’utilisateur doit idéalement pouvoir ajouter ARC01 à l’écran d’accueil de son téléphone.
+
+Prévois :
+
+* Manifeste correctement configuré.
+* Icônes adaptées.
+* Nom ARC01.
+* Couleur de thème.
+* Écran de lancement.
+* Navigation en mode standalone.
+* Gestion des pertes de connexion.
+* Synchronisation lorsque cela est techniquement possible.
+
+Évite de mettre en cache des informations sensibles de manière non sécurisée.
+
+Prépare une architecture pouvant éventuellement être adaptée à une application iOS et Android.
+
+Ne reconstruis pas immédiatement l’application dans un autre framework.
+
+Ne publie rien sur l’App Store ou Google Play sans mon autorisation.
+
+⸻
+
+35 — GESTION DES ERREURS
+
+L’application doit rester robuste et agréable lorsqu’une erreur survient.
+
+Prévois des interfaces adaptées aux situations suivantes :
+
+* Connexion Internet indisponible.
+* Erreur de chargement.
+* Session expirée.
+* Base de données indisponible.
+* Échec de sauvegarde.
+* Aucun objectif créé.
+* Aucune quête disponible.
+* Aucun Arc actif.
+* Aucun ami ajouté.
+* Aucun historique disponible.
+
+Ne laisse jamais une page blanche ou un chargement infini sans explication.
+
+Ajoute des messages compréhensibles.
+
+Permets de réessayer les opérations lorsque cela est possible.
+
+Évite d’afficher les erreurs techniques brutes.
+
+Ne simule pas une réussite si une action n’a pas réellement été sauvegardée.
+
+⸻
+
+36 — INTERFACE D’ADMINISTRATION
+
+Prévois une interface d’administration sécurisée et distincte de l’espace utilisateur.
+
+Elle doit permettre, selon les besoins du projet, de gérer :
+
+* Modèles d’Arcs.
+* Événements.
+* Guides.
+* Avatars.
+* Récompenses.
+* Niveaux.
+* Rangs.
+* Catégories prédéfinies.
+* Signalements.
+* Paramètres généraux.
+
+Ajoute des statistiques anonymisées ou agrégées concernant l’utilisation des fonctionnalités.
+
+Ne donne pas automatiquement aux administrateurs un accès aux journaux privés ou aux données personnelles sensibles.
+
+Utilise des rôles et permissions clairement définis.
+
+Prévois un historique des actions administratives importantes.
+
+⸻
+
+37 — ANALYTICS PRODUIT
+
+Prépare un système permettant de comprendre quelles fonctionnalités sont réellement utiles.
+
+Métriques envisageables :
+
+* Inscriptions.
+* Onboarding terminé.
+* Premier Arc créé.
+* Première quête accomplie.
+* Utilisateurs actifs.
+* Fréquence d’utilisation.
+* Sessions Focus réalisées.
+* Arcs terminés.
+* Utilisation des guides.
+* Utilisation des fonctionnalités sociales.
+* Taux de retour dans l’application.
+
+Privilégie une solution respectueuse de la confidentialité et compatible avec les ressources existantes.
+
+Ne collecte pas le contenu des journaux, les textes des missions privées ou les données sensibles à des fins d’analytics.
+
+Ne souscris à aucun service payant sans autorisation.
+
+⸻
+
+38 — INTERCONNEXION DES MODULES
+
+Il s’agit d’une exigence fondamentale.
+
+Je ne souhaite pas une application composée de modules indépendants qui ne communiquent pas entre eux.
+
+Tous les outils doivent fonctionner ensemble.
+
+Exemple :
+
+L’utilisateur crée un Career Arc de 90 jours.
+
+Il définit comme objectif d’apprendre le développement web.
+
+Il crée une Boss Quest.
+
+Cette Boss Quest contient plusieurs missions.
+
+Il associe ces missions à son arbre de compétences.
+
+Il démarre une session Focus sur une mission.
+
+Lorsqu’il termine cette mission :
+
+* Son expérience augmente.
+* Sa compétence progresse.
+* Son Arc progresse.
+* Ses statistiques sont actualisées.
+* Son calendrier est mis à jour.
+* Son historique enregistre l’action.
+* Son bilan hebdomadaire prend en compte cette réalisation.
+* Une récompense peut éventuellement être débloquée.
+
+L’utilisateur peut ensuite écrire une réflexion dans son journal.
+
+Toutes ces fonctionnalités doivent former une expérience cohérente.
+
+Évite cependant de compter plusieurs fois la même activité dans les récompenses.
+
+⸻
+
+39 — ORDRE DE DÉVELOPPEMENT OBLIGATOIRE
+
+Travaille méthodiquement.
+
+Ne réalise pas toutes les modifications simultanément sans contrôle.
+
+Phase 0 : Sauvegarde et audit
+
+* Sauvegarde complète.
+* Vérification de la restauration.
+* Création de la branche ARC01.
+* Audit technique.
+* Inventaire des fonctionnalités.
+* Inventaire des données.
+* Identification des risques.
+* Tests de référence de la version actuelle.
+
+Phase 1 : Rebranding et design system
+
+* Nouvelle identité ARC01.
+* Nouveau logo sans étoile.
+* Nouvelle palette.
+* Nouvelles typographies.
+* Nouveaux composants.
+* Navigation mobile et desktop.
+* Refonte des écrans d’authentification.
+* Suppression de la direction artistique viking globale.
+
+Phase 2 : Dashboard et modules existants
+
+* Refonte de Today.
+* Refonte des missions.
+* Refonte du journal.
+* Refonte des guides.
+* Refonte du calendrier.
+* Refonte du profil.
+* Refonte des statistiques.
+
+Préserve toutes les fonctionnalités existantes.
+
+Phase 3 : Gamification
+
+* XP.
+* Niveaux.
+* Rangs.
+* Streaks.
+* Achievements.
+* Character Stats.
+* Historique.
+* Évolution du profil.
+
+Phase 4 : Arcs et avatars
+
+* Arcs personnalisés.
+* Modèles d’Arcs.
+* Arc Timeline.
+* Bilans de fin d’Arc.
+* Nouvelle collection d’avatars.
+* Photos de profil personnalisées.
+* Récompenses cosmétiques.
+
+Phase 5 : Outils complémentaires
+
+* Focus Mode.
+* Skill Tree.
+* Weekly Review.
+* Monthly Report.
+* Recovery Mode.
+* Personal Guide.
+* Onboarding amélioré.
+
+Phase 6 : Événements
+
+* Système de challenges.
+* Winter Arc.
+* Événements saisonniers.
+* Récompenses exclusives.
+* Administration des événements.
+
+Phase 7 : Fonctionnalités sociales
+
+* Système d’amis.
+* Demandes d’amis.
+* Profils partagés.
+* Confidentialité.
+* Activités partagées.
+* Missions communes.
+* Signalements.
+* Blocages.
+
+Si cette phase représente un risque important pour la stabilité de la première version, prépare son architecture et reporte son activation à la V2.
+
+Phase 8 : Sécurité et optimisation
+
+* Audit des permissions.
+* Sécurisation de la base de données.
+* Optimisation des performances.
+* Correction des bugs.
+* Accessibilité.
+* Responsive design.
+* PWA.
+
+La sécurité doit également être vérifiée pendant toutes les phases précédentes.
+
+Phase 9 : Validation finale
+
+* Tests complets.
+* Comparaison avec la version initiale.
+* Vérification des migrations.
+* Vérification des données.
+* Tests sur plusieurs appareils.
+* Documentation.
+* Déploiement sur un environnement de préproduction.
+
+Effectue un commit Git clair après chaque étape importante.
+
+Ne remplace pas la production avant validation explicite.
+
+⸻
+
+40 — CHECKLIST DE TESTS OBLIGATOIRES
+
+Avant de considérer le projet comme terminé, vérifie les éléments suivants.
+
+Comptes utilisateurs
+
+* Inscription.
+* Connexion.
+* Déconnexion.
+* Réinitialisation du mot de passe.
+* Conservation des anciens comptes.
+* Conservation des anciennes données.
+* Modification du profil.
+* Importation d’une photo.
+
+Missions
+
+* Création.
+* Modification.
+* Suppression.
+* Validation.
+* Annulation d’une validation.
+* Récurrence.
+* Sous-tâches.
+* Échéances.
+* Filtres.
+* Association à un Arc.
+
+Gamification
+
+* Attribution correcte de l’expérience.
+* Absence de récompenses dupliquées.
+* Passage de niveau.
+* Déblocage des rangs.
+* Déblocage des récompenses.
+* Calcul des streaks.
+* Gestion des jours de repos.
+* Cohérence des statistiques.
+
+Arcs
+
+* Création.
+* Modification.
+* Association des missions.
+* Progression.
+* Pause.
+* Reprise.
+* Fin.
+* Archivage.
+* Bilan final.
+
+Journal
+
+* Création d’une entrée.
+* Modification.
+* Sauvegarde.
+* Historique.
+* Recherche.
+* Suppression.
+* Confidentialité.
+
+Focus
+
+* Démarrage.
+* Pause.
+* Reprise.
+* Fin.
+* Changement de page.
+* Retour après interruption.
+* Association aux missions.
+* Historique.
+
+Social
+
+* Demande d’ami.
+* Acceptation.
+* Refus.
+* Suppression.
+* Blocage.
+* Confidentialité.
+* Permissions.
+* Missions partagées.
+
+Interface
+
+* iPhone.
+* Android.
+* Tablette.
+* Ordinateur.
+* Safari.
+* Chrome.
+* Firefox.
+* Différentes résolutions.
+* Navigation clavier.
+* États de chargement.
+* États d’erreur.
+
+Sécurité
+
+* Accès entre deux comptes distincts.
+* Protection des journaux.
+* Protection des missions privées.
+* Protection des fichiers.
+* Validation des données.
+* Protection des endpoints.
+* Absence de secrets exposés.
+* Vérification des autorisations administratives.
+
+Utilise des tests automatisés lorsque cela est possible.
+
+Prévois des tests unitaires, d’intégration et end-to-end.
+
+Indique précisément les tests réellement exécutés et ceux nécessitant encore une validation manuelle.
+
+Vérifie que le build de production fonctionne.
+
+Chaque bouton doit fonctionner.
+
+Chaque formulaire doit enregistrer réellement les données.
+
+Chaque statistique doit être calculée correctement.
+
+⸻
+
+41 — INTERDICTIONS ABSOLUES
+
+Pendant toute la durée du développement :
+
+* Ne supprime aucune fonctionnalité existante sans autorisation.
+* Ne perds aucune donnée utilisateur.
+* Ne réinitialise pas la base de données de production.
+* Ne modifie pas les secrets sans nécessité.
+* Ne publie aucune clé API.
+* Ne crée pas de statistiques fictives en production.
+* Ne présente pas des boutons non fonctionnels comme terminés.
+* Ne remplace pas une fonctionnalité réelle par une simple maquette.
+* Ne souscris à aucun service payant.
+* Ne change pas inutilement de framework.
+* Ne modifie pas la production sans validation.
+* Ne crée pas de système d’abonnement ou de paiement pour le moment.
+* Ne réintroduis pas la direction artistique viking comme identité globale.
+* N’utilise pas d’étoile dans le logo ARC01.
+* Ne dégrade pas les performances pour ajouter des effets graphiques.
+* Ne compromets pas la confidentialité pour ajouter des fonctionnalités sociales.
+* Ne prétends pas avoir effectué des sauvegardes ou des tests qui n’ont pas réellement été réalisés.
+
+⸻
+
+42 — LIVRABLES FINAUX ATTENDUS
+
+À la fin de chaque phase, fournis un rapport comprenant :
+
+* Fonctionnalités ajoutées.
+* Fonctionnalités améliorées.
+* Fichiers modifiés.
+* Modifications de la base de données.
+* Migrations réalisées.
+* Bugs corrigés.
+* Tests exécutés.
+* Résultats des tests.
+* Problèmes rencontrés.
+* Limitations restantes.
+* Décisions techniques prises.
+* Procédure de restauration.
+
+À la fin du projet, fournis également :
+
+* Documentation technique.
+* Documentation d’administration.
+* Liste des fonctionnalités disponibles.
+* Liste des fonctionnalités conservées.
+* Liste des fonctionnalités prévues pour la V2.
+* Procédure de déploiement.
+* Procédure de sauvegarde.
+* Procédure de restauration.
+* Estimation des éventuels coûts d’infrastructure.
+* Comparaison entre Winter Arc et ARC01.
+* Captures de la version mobile.
+* Captures de la version desktop.
+* Résultats des tests de performance.
+* Résultats des vérifications de sécurité.
+
+⸻
+
+43 — AUTONOMIE ET AMÉLIORATIONS SUPPLÉMENTAIRES
+
+Tu disposes d’une autonomie pour améliorer les détails ergonomiques, graphiques et techniques lorsque cela respecte le cahier des charges.
+
+Si tu identifies :
+
+* Une meilleure organisation.
+* Un problème de navigation.
+* Une incohérence graphique.
+* Une fonctionnalité mal optimisée.
+* Un bug.
+* Une faille de sécurité.
+* Une amélioration pertinente.
+* Une manière plus efficace de connecter les modules.
+
+Tu peux proposer et appliquer les améliorations non destructives.
+
+Pour les décisions importantes, les changements d’architecture risqués, les coûts supplémentaires ou les modifications susceptibles d’affecter les données, demande mon accord.
+
+Ne bloque pas inutilement l’ensemble du développement lorsqu’une tâche indépendante peut être réalisée sans risque.
+
+Privilégie systématiquement la qualité, la stabilité et la cohérence.
+
+⸻
+
+44 — EXIGENCE FINALE DE QUALITÉ
+
+Je ne souhaite pas obtenir un simple site de productivité avec quelques points d’expérience ajoutés artificiellement.
+
+Je souhaite obtenir un véritable produit numérique professionnel.
+
+ARC01 doit posséder sa propre personnalité.
+
+Il doit réunir :
+
+* L’élégance des applications premium.
+* L’ergonomie des meilleures applications de productivité.
+* La satisfaction de progression des RPG modernes.
+* La profondeur d’un système de développement personnel.
+* La simplicité d’une application utilisable quotidiennement.
+* La cohérence d’un véritable écosystème.
+
+L’utilisateur doit avoir l’impression de construire progressivement son personnage et sa propre histoire.
+
+Chaque Arc doit représenter un chapitre de sa vie.
+
+Chaque quête doit avoir une utilité concrète.
+
+Chaque récompense doit avoir une signification.
+
+Chaque statistique doit être compréhensible.
+
+Chaque fonctionnalité doit être réellement opérationnelle.
+
+L’ensemble doit sembler avoir été conçu par une véritable équipe produit professionnelle.
+
+Conserve tout ce qui fonctionne déjà dans Winter Arc.
+
+Améliore ce qui existe.
+
+Ajoute les fonctionnalités pertinentes.
+
+Ne sacrifie jamais la stabilité, la sécurité, les données utilisateurs ou la qualité au profit d’une transformation purement visuelle.
+
+Commence maintenant par la sauvegarde intégrale et l’audit du projet existant.
+
+Établis ensuite ton plan d’exécution et commence les différentes phases dans l’ordre défini.
+
+Ne te limite pas à me présenter un plan théorique : réalise concrètement les modifications autorisées, teste-les et documente les résultats.
+
+En cas de blocage réel, explique-le et poursuis les tâches indépendantes qui peuvent être réalisées sans risque.
+
+Ne déploie pas la nouvelle version en production avant sa validation finale.
+
+ARC01 — Build Your Next Arc.
