@@ -10,7 +10,9 @@ window.ARC01 = {
 (function () {
   var add = {
     en: {
-      tagline: 'Transform your life<br>into an RPG.',
+      tagline: 'Every journey begins<br>with a choice.',
+      land_begin: 'Begin your Arc', land_restore: 'Already have an Arc? Restore a backup',
+      char_title: 'Choose your character', char_sub: 'Your story starts here. Choose the visual identity that will follow you as you evolve.',
       bk_title: 'Backup',
       bk_desc: 'Your progress lives only in this browser. Export it to keep a copy, or to move it to another device. Vision Board images are not included.',
       bk_export: 'Export my data',
@@ -22,7 +24,9 @@ window.ARC01 = {
       bk_import_err: 'This file is not a valid ARC01 / Winter Arc backup.'
     },
     fr: {
-      tagline: 'Transforme ta vie<br>en RPG.',
+      tagline: 'Chaque transformation commence<br>par une d\u00E9cision.',
+      land_begin: 'Commencer mon Arc', land_restore: 'D\u00E9j\u00E0 un Arc ? Restaurer ma sauvegarde',
+      char_title: 'Choisis ton personnage', char_sub: 'Ton histoire commence ici. Choisis l\u2019identit\u00E9 visuelle qui t\u2019accompagnera dans ton \u00E9volution.',
       bk_title: 'Sauvegarde',
       bk_desc: 'Ta progression n’existe que dans ce navigateur. Exporte-la pour en garder une copie ou la passer sur un autre appareil. Les images du Vision Board ne sont pas incluses.',
       bk_export: 'Exporter mes données',
@@ -34,7 +38,9 @@ window.ARC01 = {
       bk_import_err: 'Ce fichier n’est pas une sauvegarde ARC01 / Winter Arc valide.'
     },
     nl: {
-      tagline: 'Maak van je leven<br>een RPG.',
+      tagline: 'Elke reis begint<br>met een keuze.',
+      land_begin: 'Begin je Arc', land_restore: 'Al een Arc? Back-up herstellen',
+      char_title: 'Kies je personage', char_sub: 'Je verhaal begint hier. Kies de visuele identiteit die je evolutie begeleidt.',
       bk_title: 'Back-up',
       bk_desc: 'Je voortgang bestaat alleen in deze browser. Exporteer hem om een kopie te bewaren of over te zetten naar een ander toestel. Vision Board-afbeeldingen zijn niet inbegrepen.',
       bk_export: 'Mijn gegevens exporteren',

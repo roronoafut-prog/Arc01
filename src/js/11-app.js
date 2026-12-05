@@ -205,13 +205,14 @@ var cycle = '<div class="taglinecycle fadein d2">' +
 taglines.map(function (x, i) {
 return '<span class="heroline tl' + (i === 0 ? ' on' : '') + '"' + (i ? ' aria-hidden="true"' : '') + '>' + x + '</span>';
 }).join('') + '</div>';
-return '<div class="hero">' +
-'<h1 class="big arc01-logo fadein d1" aria-label="ARC01"><span class="arc01-word">ARC01</span></h1>' +
+return (window.ARC01UI ? window.ARC01UI.landingArt() : '') + '<div class="hero">' +
+'<h1 class="big arc01-logo fadein d1" aria-label="ARC01"><svg class="arc01-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d=\"M12 0L13.6 10.4L24 12L13.6 13.6L12 24L10.4 13.6L0 12L10.4 10.4Z\"/><path opacity=\".55\" d=\"M17.2 6.8L13 12L17.2 17.2L12 13L6.8 17.2L11 12L6.8 6.8L12 11Z\"/></svg><span class="arc01-word">ARC01</span></h1>' +
 '<p class="arc01-slogan fadein d1">' + esc(window.ARC01 ? window.ARC01.slogan : '') + '</p>' +
 cycle +
 '<div class="fadein d3" style="max-width:330px;margin:30px auto 0">' +
-'<button class="btn" data-action="begin">' + esc(t('land_begin', 'en')) + ' <span class="arrow">\u2192</span></button>' +
-(hasProgress ? '<button class="btn ghost" style="margin-top:11px" data-action="continue">' + esc(t('land_continue', 'en')) + '</button>' : '') +
+'<button class="btn" data-action="begin">' + esc(T('land_begin')) + ' <span class="arrow">\u2192</span></button>' +
+(hasProgress ? '<button class="btn ghost" style="margin-top:11px" data-action="continue">' + esc(T('land_continue')) + '</button>' : '') +
+'<button class="land-restore" data-arc01-import="1">' + esc(T('land_restore')) + '</button><input type="file" id="arc01-bk-file" accept="application/json,.json" hidden><p class="arc01-msg" id="arc01-bk-msg" role="status" aria-live="polite"></p>' +
 '</div>' +
 '<div class="vline fadein d3"></div>' +
 '<p class="quote fadein d4">' + esc(t('land_quote', 'en')) + '</p>' +
@@ -377,7 +378,7 @@ var canContinue = ap === 'female' || ap === 'male';
 var cards = window.APPEARANCES.map(function (a) {
 var on = ap === a;
 return '<button class="appcard' + (on ? ' on' : '') + '" data-appear="' + a + '" role="button" tabindex="0" aria-pressed="' + on + '">' +
-'<span class="appart">' + charSilhouette('ascendant', a) + '</span>' +
+'<span class="appart">' + ((window.ARC01UI && window.ARC01UI.genderArt(a)) || charSilhouette('ascendant', a)) + '</span>' +
 '<span class="applabel">' + esc(T('appear_' + a)) + '</span>' + selMark() + '</button>';
 }).join('');
 return '<div class="idscreen">' +
@@ -2920,7 +2921,7 @@ var danger = '<section class="set-block danger"><h2 class="set-h">' + esc(T('set
 var body = '<div class="gamescreen settings">' +
 '<div class="center fadein"><div class="kicker">' + esc(T('nav_settings')) + '</div>' +
 '<h1 class="title" style="font-size:clamp(22px,6.5vw,30px)">' + esc(T('nav_settings')) + '</h1><div class="divider"></div></div>' +
-profile + arc + prefs + backup + markets + about + danger + '</div>';
+profile + (window.ARC01UI ? window.ARC01UI.personalization(state) : '') + arc + prefs + backup + markets + about + danger + '</div>';
 return '<div class="gamewrap">' + body + bottomNav() + '</div>';
 }
 function renderPending() {

@@ -1,0 +1,350 @@
+ARC01 — Sélection du personnage et expérience d’introduction
+
+1. Objectif général
+
+Je souhaite intégrer à ARC01 une expérience d’introduction immersive permettant à chaque nouvel utilisateur de choisir entre un personnage masculin et un personnage féminin, puis de sélectionner son archétype.
+
+Cette fonctionnalité doit respecter intégralement la nouvelle direction artistique ARC01 et les banques d’images que je te transmets.
+
+Avant toute modification, effectue une sauvegarde complète du projet et assure-toi de ne supprimer aucune fonctionnalité ni donnée existante.
+
+2. Écran d’introduction
+
+Lors de la première ouverture du site, présente un écran d’accueil cinématique en plein écran.
+
+Cet écran doit contenir :
+
+* Le logo ARC01 avec son étoile à huit branches.
+* Un fond sombre, immersif, bleu nuit et noir profond.
+* Des illustrations masculines et féminines intégrées naturellement au décor.
+* Une animation d’apparition élégante et discrète.
+* Une phrase d’introduction.
+
+Exemple :
+
+Every journey begins with a choice.
+
+« Chaque transformation commence par une décision. »
+
+Ajoute un bouton principal :
+
+Commencer mon Arc
+
+Ainsi qu’un accès « Déjà un compte ? Se connecter » pour les utilisateurs existants.
+
+L’expérience doit ressembler à l’introduction d’un RPG premium contemporain, sans être excessive ni ressembler à un jeu mobile bon marché.
+
+3. Choix de l’apparence du personnage
+
+Après avoir cliqué sur « Commencer mon Arc », affiche un écran intitulé :
+
+Choisis ton personnage
+
+Sous-titre :
+
+« Ton histoire commence ici. Choisis l’identité visuelle qui t’accompagnera dans ton évolution. »
+
+Présente deux grandes cartes illustrées :
+
+Personnage masculin
+
+Utilise les illustrations masculines de la banque d’images ARC01.
+
+Personnage féminin
+
+Utilise les nouvelles illustrations féminines de la banque d’images ARC01.
+
+Les deux cartes doivent avoir exactement la même importance visuelle, les mêmes dimensions et la même qualité graphique.
+
+Sur ordinateur, présente les cartes côte à côte avec de grandes illustrations verticales.
+
+Sur mobile, adapte leur disposition pour conserver une sélection confortable et immersive.
+
+Lorsqu’un personnage est sélectionné :
+
+* Sa carte bénéficie d’une bordure bleu acier lumineuse et discrète.
+* L’illustration s’anime légèrement.
+* Une coche de sélection apparaît.
+* Le bouton « Continuer » devient accessible.
+
+Le choix ne doit pas être effectué automatiquement.
+
+4. Sélection de l’archétype
+
+Après le choix masculin ou féminin, affiche les quatre archétypes principaux avec les illustrations correspondantes.
+
+THE HUNTER
+
+Discipline · Force · Détermination
+
+« Dépasse tes limites et forge ta discipline à travers l’effort quotidien. »
+
+Univers graphique : entraînement, sport, boxe, endurance et détermination.
+
+THE STRATEGIST
+
+Maîtrise · Analyse · Exécution
+
+« Observe, apprends, construis et transforme tes ambitions en résultats. »
+
+Univers graphique : carrière, finance, entrepreneuriat, bureaux et villes modernes.
+
+THE ASCENDANT
+
+Évolution · Connaissance · Équilibre
+
+« Développe ton potentiel et construis une meilleure version de toi-même. »
+
+Univers graphique : apprentissage, contemplation, horizons et développement personnel.
+
+THE REBEL
+
+Liberté · Indépendance · Créativité
+
+« Trace ton propre chemin et construis une vie qui te ressemble. »
+
+Univers graphique : indépendance, créativité, voyages et architecture urbaine.
+
+Chaque archétype doit posséder sa propre illustration masculine et féminine.
+
+Cela représente un minimum de huit apparences principales.
+
+Conserve les noms, descriptions et règles des archétypes existants lorsqu’ils sont déjà définis dans le projet.
+
+5. Design de l’écran de sélection
+
+Respecte précisément la direction artistique des maquettes ARC01.
+
+* Noir abyssal et bleu nuit dominants.
+* Cartes légèrement translucides.
+* Illustrations anime semi-réalistes et cinématiques.
+* Typographie serif élégante pour les titres.
+* Typographie moderne pour les informations fonctionnelles.
+* Bordures fines.
+* Accents argentés et bleu acier.
+* Effets dorés extrêmement discrets.
+* Dégradés sombres derrière les textes.
+* Profondeur visuelle naturelle.
+
+Les personnages doivent occuper une place importante dans les cartes.
+
+Évite les effets néon excessifs, les couleurs trop saturées, les décorations médiévales et les interfaces génériques.
+
+6. Personnalisation du profil
+
+Après la sélection de l’archétype, propose une étape de personnalisation utilisant les informations déjà renseignées par l’utilisateur lorsqu’elles sont disponibles.
+
+Permets de définir :
+
+* Pseudonyme.
+* Avatar.
+* Apparence du personnage.
+* Archétype.
+* Préférences personnelles.
+* Objectifs principaux, si cette fonctionnalité existe déjà.
+
+Ajoute un récapitulatif du personnage sélectionné avant la validation finale.
+
+Bouton final :
+
+Begin your Arc — Commencer mon aventure
+
+Prévois une transition cinématique légère vers le tableau de bord.
+
+7. Adaptation dynamique de toute la plateforme
+
+Le choix masculin ou féminin ne doit pas uniquement modifier l’avatar du profil.
+
+Il doit adapter automatiquement les illustrations correspondantes sur l’ensemble de la plateforme :
+
+* Tableau de bord.
+* Profil.
+* Bannières.
+* Écran de progression.
+* Quêtes.
+* Career Arc.
+* Physical Arc.
+* Knowledge Arc.
+* Mental Arc.
+* Lifestyle Arc.
+* Lieux de carrière.
+* Écrans de passage de niveau.
+* Récompenses.
+* Écrans d’accomplissement.
+
+Par exemple, une utilisatrice ayant choisi The Strategist doit retrouver la version féminine de ce personnage dans son tableau de bord, ses quêtes professionnelles et ses illustrations de progression.
+
+Les illustrations neutres des lieux peuvent rester communes aux deux apparences.
+
+Le personnage doit conserver une identité visuelle reconnaissable à travers ses différentes illustrations.
+
+8. Évolution visuelle selon la progression
+
+Lorsque les illustrations correspondantes sont disponibles, adapte l’apparence du personnage selon sa progression réelle.
+
+Prévois quatre orientations visuelles :
+
+* Foundation : début du parcours, préparation et construction des habitudes.
+* Evolution : travail, apprentissage et discipline.
+* Mastery : maîtrise, confiance et accomplissement.
+* Ascension : réalisation des objectifs et nouvelle étape du parcours.
+
+Ces orientations doivent être compatibles avec les niveaux et les rangs déjà présents.
+
+Ne crée pas de nouveaux seuils d’XP arbitraires.
+
+L’évolution visuelle doit fonctionner aussi bien pour les personnages masculins que féminins.
+
+9. Organisation de la banque d’images
+
+Organise les ressources graphiques selon une structure centralisée, adaptée à l’architecture existante.
+
+assets/arc01/characters/
+
+* male/hunter/
+* male/strategist/
+* male/ascendant/
+* male/rebel/
+* female/hunter/
+* female/strategist/
+* female/ascendant/
+* female/rebel/
+
+Pour chaque personnage, prévois les catégories suivantes :
+
+* portrait.webp
+* avatar.webp
+* selection.webp
+* banner.webp
+* foundation.webp
+* evolution.webp
+* mastery.webp
+* ascension.webp
+
+Ces noms constituent une convention d’organisation, pas une obligation de créer des fichiers fictifs.
+
+Utilise uniquement les ressources réellement disponibles.
+
+Crée un registre centralisé permettant de retrouver automatiquement la bonne illustration selon :
+
+* L’apparence sélectionnée.
+* L’archétype.
+* Le niveau.
+* Le domaine.
+* Le contexte.
+* Le format de l’écran.
+
+Prévois une illustration de secours cohérente lorsqu’une ressource spécifique est manquante.
+
+Ne mélange jamais accidentellement les variantes masculines et féminines.
+
+10. Sauvegarde du choix utilisateur
+
+Enregistre durablement les préférences dans le système de profil existant.
+
+Adapte le modèle de données pour conserver, si nécessaire :
+
+* characterAppearance
+* characterArchetype
+* characterVariant
+* selectedAvatar
+* onboardingCompleted
+
+Vérifie les champs déjà disponibles avant d’en créer de nouveaux.
+
+Le choix doit être synchronisé avec le compte utilisateur et conservé après une déconnexion, un changement d’appareil ou un rechargement du site.
+
+Ne te limite pas au localStorage si une base de données utilisateur existe déjà.
+
+Respecte les permissions et l’isolation des données entre comptes.
+
+11. Comportement pour les utilisateurs existants
+
+L’introduction complète ne doit pas réapparaître à chaque ouverture du site.
+
+Pour les nouveaux utilisateurs, affiche le parcours de sélection lors de leur première inscription.
+
+Pour les utilisateurs existants ayant déjà un personnage compatible, conserve leur choix.
+
+Pour ceux n’ayant jamais sélectionné leur apparence, propose une sélection unique lors de leur prochaine connexion.
+
+Ne réinitialise jamais leur progression.
+
+Les utilisateurs déjà configurés doivent accéder directement à leur tableau de bord.
+
+12. Modification ultérieure du personnage
+
+Ajoute dans le profil ou les paramètres une rubrique :
+
+Personnalisation du personnage
+
+Elle doit permettre de :
+
+* Changer d’apparence masculine ou féminine.
+* Modifier son avatar.
+* Consulter les apparences disponibles.
+* Prévisualiser le résultat.
+* Enregistrer les modifications.
+
+Le changement d’apparence ne doit entraîner aucune perte d’XP, de niveau, de récompenses, de monnaie virtuelle, de statistiques ou de quêtes.
+
+Si le changement d’archétype possède déjà des règles spécifiques, conserve-les.
+
+L’apparence masculine ou féminine doit rester un choix esthétique indépendant des capacités et des possibilités offertes à l’utilisateur.
+
+13. Animations et transitions
+
+Ajoute des animations premium et légères :
+
+* Apparition progressive du logo.
+* Fondu des illustrations.
+* Léger mouvement de profondeur des personnages.
+* Transition entre les étapes.
+* Mise en évidence du personnage sélectionné.
+* Animation de confirmation finale.
+
+Utilise principalement des transitions CSS ou les outils d’animation déjà présents dans le projet.
+
+Respecte les préférences de réduction des animations.
+
+N’ajoute pas de dépendances lourdes inutilement.
+
+14. Ergonomie et compatibilité
+
+L’ensemble doit être parfaitement adapté :
+
+* Aux iPhone.
+* Aux smartphones Android.
+* Aux tablettes.
+* Aux ordinateurs.
+* Aux grands écrans.
+
+Optimise les images en WebP ou AVIF.
+
+Vérifie les temps de chargement, les zones tactiles, la navigation clavier, les contrastes et les safe areas mobiles.
+
+Ne bloque jamais l’accès au compte à cause d’une image qui ne se charge pas.
+
+15. Tests et validation
+
+Avant de considérer le travail terminé, vérifie :
+
+* Inscription avec un personnage masculin.
+* Inscription avec un personnage féminin.
+* Sélection des quatre archétypes pour chaque apparence.
+* Sauvegarde du choix.
+* Synchronisation entre appareils.
+* Affichage des illustrations correspondantes.
+* Modification ultérieure de l’apparence.
+* Conservation de la progression.
+* Compatibilité avec les anciens comptes.
+* Absence de régression sur les fonctionnalités existantes.
+* Qualité graphique sur mobile et ordinateur.
+
+Fournis-moi des captures d’écran de chaque étape du parcours et des deux variantes du tableau de bord.
+
+Ne déploie pas en production avant d’avoir effectué les tests nécessaires.
+
+Le résultat final doit donner l’impression que chaque utilisateur devient le personnage principal de sa propre histoire.
+
+ARC01 — Your life. Your journey. Your evolution.
